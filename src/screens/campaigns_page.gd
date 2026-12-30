@@ -51,17 +51,19 @@ func _everywhere() -> Array:
 	for region: Dictionary in regions:
 		chips.append(Ui.button(region.title, _choose.bind(region.id), "ChipOn" if _region == region.id else "Chip"))
 	var lines: Array = [Ui.label("¿Dónde queréis jugar?", "Heading"), Ui.flow(chips, 6)]
+	# Each one with its region, first those the app has and then those on paper.
+	var shown: Array = []
 	for region: Dictionary in regions:
-		if not _region.is_empty() and region.id != _region:
-			continue
-		lines.append(Ui.column([Ui.label(region.title, "Heading"), Ui.label(region.text, "Small")], 0))
-		for one: Dictionary in Compendium.catalogue.campaigns:
-			if one.region == region.id:
-				lines.append(_card(one, one.tone))
-		for one: Dictionary in Compendium.catalogue.paper:
-			if one.region == region.id:
-				lines.append(Ui.card([Ui.label(one.title, "Strong"), Ui.label(AdventureScreen.describe_levels(one), "Caption"), Ui.label(one.text, "Small"), Ui.label("Se juega con el libro delante: el vuestro está en inglés o no se puede leer bien.", "Caption")], 2))
+		if _region.is_empty() or region.id == _region:
+			for one: Dictionary in Compendium.catalogue.campaigns + Compendium.catalogue.paper:
+				if one.region == region.id:
+					shown.append([region, one])
+	lines.append(PagedList.new(PagedList.cut(shown), func(pair: Array) -> Control: return _card(pair[1], pair[1].tone) if pair[1].has("tone") else _paper_card(pair[1]), 12, open_pages, _region, 0, func(pair: Array) -> Array: return [pair[0].title, pair[0].text]))
 	return lines
+
+
+func _paper_card(one: Dictionary) -> Control:
+	return Ui.card([Ui.label(one.title, "Strong"), Ui.label(AdventureScreen.describe_levels(one), "Caption"), Ui.label(one.text, "Small"), Ui.label("Se juega con el libro delante: el vuestro está en inglés o no se puede leer bien.", "Caption")], 2)
 
 
 func _choose(region: String) -> void:

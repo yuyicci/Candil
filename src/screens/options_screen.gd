@@ -26,16 +26,16 @@ func _build() -> void:
 			for one: Dictionary in book.backgrounds:
 				lines.append(Ui.card([Ui.fold(one.name, ", ".join(one.skills), func() -> Control: return Ui.prose(one.text + ["**%s**" % one.feature] + one.feature_text))]))
 		3:
-			lines.append(_folds(book.feats))
+			lines.append(_folds("Dotes", book.feats))
 		4:
 			for group: Array in [["Invocaciones de brujo", book.invocations], ["Maniobras de guerrero", book.manoeuvres], ["Metamagia de hechicero", book.metamagic], ["Disciplinas de monje", book.disciplines]]:
 				lines.append(Ui.label(group[0], "Heading"))
-				lines.append(_folds(group[1]))
+				lines.append(_folds(group[0], group[1]))
 	content.add_child(Ui.margin(Ui.column(lines, 12), 16, 12))
 
 
-func _folds(list: Array) -> Control:
-	return Ui.card(list.map(func(one: Dictionary) -> Control: return Ui.fold(one.name, "", func() -> Control: return Ui.prose(one.text))), 2)
+func _folds(title: String, list: Array) -> Control:
+	return Ui.card([PagedList.new(PagedList.cut(list), func(one: Dictionary) -> Control: return Ui.fold(one.name, "", func() -> Control: return Ui.prose(one.text)), 2, open_pages, title)])
 
 
 func _card(one: Dictionary, open: Callable) -> Control:

@@ -22,8 +22,7 @@ func _build() -> void:
 		lines.append(Ui.label({"quests": "Todavía no hay misiones.", "people": "Aquí apuntaréis a quién habéis conocido.", "journal": "Escribid dos líneas al acabar cada sesión y nadie olvidará lo que pasó."}[id], "Small"))
 	if id == "people" and Table.state.data.campaign == Edition.get_first() and _can_write() and Table.is_master and notes.size() < 5:
 		lines.append(Ui.button("Cargar la gente de " + Edition.text("first_campaign_name"), _load_people, "Button", "users"))
-	for note: Dictionary in notes:
-		lines.append(_row(id, note))
+	lines.append(PagedList.new(PagedList.cut(notes), func(note: Dictionary) -> Control: return _row(id, note), 10, open_pages, id))
 	if _can_write():
 		lines.append(Ui.button("Añadir", write.bind(id), "Primary", "plus"))
 	content.add_child(Ui.margin(Ui.column(lines, 10), 16, 6))

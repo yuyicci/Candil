@@ -2,8 +2,6 @@ class_name ChoicePage
 extends Screen
 ## One decision of a character: skills, spells, speciality… Tapping an option marks it; its text can be read there.
 
-const MAX_SHOWN: int = 60
-
 var _id: String
 var _decision: Dictionary
 var _options: Array = []
@@ -111,15 +109,12 @@ func _fill() -> void:
 	if _list.get_parent() == null:
 		return
 	Ui.clear(_list)
-	var shown: int = 0
 	var wanted: String = Compendium.simplify(_query)
-	for one: Dictionary in _options:
-		if shown >= MAX_SHOWN or (not wanted.is_empty() and not Compendium.simplify(one.name).contains(wanted)) or (not _group.is_empty() and one.group != _group):
-			continue
-		shown += 1
-		_list.add_child(_option(one))
-	if shown == 0:
+	var shown: Array = _options.filter(func(one: Dictionary) -> bool:
+		return (wanted.is_empty() or Compendium.simplify(one.name).contains(wanted)) and (_group.is_empty() or one.group == _group))
+	if shown.is_empty():
 		_list.add_child(Ui.label("No hay ninguna opción así.", "Small"))
+	_list.add_child(PagedList.new(PagedList.cut(shown), _option, 8, open_pages, "%s/%s" % [_group, wanted]))
 
 
 func _option(one: Dictionary) -> Control:

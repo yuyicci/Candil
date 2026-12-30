@@ -2,8 +2,6 @@ class_name HistoryPage
 extends Screen
 ## What has changed in the characters, newest first. Only the master has it, and may undo anything.
 
-const MAX_SHOWN: int = 60
-
 var _id: String
 var _shows_all: bool = false
 
@@ -21,13 +19,11 @@ func _build() -> void:
 			_shows_all = index == 1
 			refresh()),
 	]
-	var shown: int = 0
-	for entry: Dictionary in Table.state.data.history:
-		if shown < MAX_SHOWN and (_id.is_empty() or entry.hero == _id) and (_shows_all or entry.by_player) and Table.state.data.characters.has(entry.hero):
-			shown += 1
-			lines.append(_row(entry))
-	if shown == 0:
+	var entries: Array = Table.state.data.history.filter(func(entry: Dictionary) -> bool:
+		return (_id.is_empty() or entry.hero == _id) and (_shows_all or entry.by_player) and Table.state.data.characters.has(entry.hero))
+	if entries.is_empty():
 		lines.append(Ui.label("Todavía no hay cambios.", "Small"))
+	lines.append(PagedList.new(PagedList.cut(entries), _row, 10, open_pages, str(_shows_all)))
 	content.add_child(Ui.margin(Ui.column(lines, 10), 16, 6))
 
 

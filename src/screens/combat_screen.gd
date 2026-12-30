@@ -23,8 +23,8 @@ func _build() -> void:
 	else:
 		lines.append(Ui.label("Preparar combate", "Title"))
 		lines.append(_difficulty())
-	for index: int in combat.list.size():
-		lines.append(_row(combat.list[index], is_running and index == combat.turn))
+	# Each turn opens the page of whoever has it.
+	lines.append(PagedList.new(PagedList.cut(range(combat.list.size())), func(index: int) -> Control: return _row(combat.list[index], is_running and index == combat.turn), 12, open_pages, "%d/%d" % [combat.round, combat.turn], combat.turn if is_running else 0))
 	if not Link.is_guest():
 		if not is_running:
 			lines.append(Ui.button("Tirar iniciativa y empezar", _start, "Primary", "swords"))

@@ -59,13 +59,16 @@ func _set_level(level: int) -> void:
 
 func _search() -> void:
 	Ui.clear(_results)
-	var found: Array = Compendium.find(Compendium.spells, _query, 60, _is_wanted)
+	var found: Array = Compendium.find(Compendium.spells, _query, _is_wanted)
 	if found.is_empty():
 		_results.add_child(Ui.label("No hay ninguno así. Quita algún filtro o prueba otra palabra.", "Small"))
-	for spell: Dictionary in found:
-		var number: Label = Ui.colored("T" if spell.level == 0 else str(spell.level), "Number", Ink.MOSS, false)
-		number.custom_minimum_size.x = 26
-		_results.add_child(Ui.tappable(Ui.row([number, Ui.column([Ui.label(spell.name, "Strong"), Ui.label(get_summary(spell), "Small")], 0)], 12), _open_spell.bind(spell), 7))
+	_results.add_child(PagedList.new(PagedList.cut(found), _row, 0, open_pages, "%s/%d/%s" % [_class, _level, _query]))
+
+
+func _row(spell: Dictionary) -> Control:
+	var number: Label = Ui.colored("T" if spell.level == 0 else str(spell.level), "Number", Ink.MOSS, false)
+	number.custom_minimum_size.x = 26
+	return Ui.tappable(Ui.row([number, Ui.column([Ui.label(spell.name, "Strong"), Ui.label(get_summary(spell), "Small")], 0)], 12), _open_spell.bind(spell), 7)
 
 
 static func get_summary(spell: Dictionary) -> String:

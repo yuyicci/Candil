@@ -129,7 +129,7 @@ func get_magic_item(name: String) -> Dictionary:
 
 
 ## Names that match, best first. English words also find their Spanish name, and the other way round.
-func find(list: Array, query: String, limit: int, filter: Callable = Callable()) -> Array:
+func find(list: Array, query: String, filter: Callable = Callable()) -> Array:
 	var wanted: Array[String] = _expand(simplify(query))
 	var found: Array[Array] = [[], [], []]
 	for one: Dictionary in list:
@@ -142,9 +142,9 @@ func find(list: Array, query: String, limit: int, filter: Callable = Callable())
 				rank = 0
 			elif at > 0:
 				rank = mini(rank, 1 if one.key[at - 1] == " " else 2)
-		if rank < 3 and found[rank].size() < limit:
+		if rank < 3:
 			found[rank].append(one)
-	return (found[0] + found[1] + found[2]).slice(0, limit)
+	return found[0] + found[1] + found[2]
 
 
 func has_art(monster: Dictionary) -> bool:

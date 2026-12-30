@@ -293,7 +293,7 @@ func _build_features(hero: Dictionary) -> Array:
 	var lines: Array = []
 	for group: Array in get_features(hero):
 		lines.append(Ui.label(group[0], "Heading"))
-		lines.append(_folds(group[1]))
+		lines.append(_folds(group[0], group[1]))
 	return lines
 
 
@@ -323,8 +323,8 @@ static func get_features(hero: Dictionary) -> Array:
 	return groups.filter(func(group: Array) -> bool: return not group[1].is_empty())
 
 
-func _folds(parts: Array) -> Control:
-	return Ui.card(parts.map(func(part: Array) -> Control: return Ui.fold(part[0], part[2] if part.size() > 2 else "", func() -> Control: return Ui.prose(part[1]))), 2)
+func _folds(title: String, parts: Array) -> Control:
+	return Ui.card([PagedList.new(PagedList.cut(parts), func(part: Array) -> Control: return Ui.fold(part[0], part[2] if part.size() > 2 else "", func() -> Control: return Ui.prose(part[1])), 2, open_pages, "Rasgos/" + title)])
 
 
 static func _text_of(kind: String, pick: String) -> Array:
@@ -364,10 +364,11 @@ func _build_magic(hero: Dictionary) -> Array:
 			by_level[level].append(spell_name)
 	var levels: Array = by_level.keys()
 	levels.sort()
+	var known_spells: Array = []
 	for level: int in levels:
 		by_level[level].sort()
-		lines.append(Ui.label("Trucos" if level == 0 else "Conjuros de nivel %d" % level, "Heading"))
-		lines.append(Ui.column(by_level[level].map(func(spell_name: String) -> Control: return _spell_row(spell_name, granted.has(spell_name))), 0))
+		known_spells += by_level[level].map(func(spell_name: String) -> Array: return [level, spell_name])
+	lines.append(PagedList.new(PagedList.cut(known_spells), func(one: Array) -> Control: return _spell_row(one[1], granted.has(one[1])), 0, open_pages, "Magia", 0, func(one: Array) -> Array: return ["Trucos" if one[0] == 0 else "Conjuros de nivel %d" % one[0], ""]))
 	lines.append(Ui.button("Añadir otro conjuro", func() -> void: App.open("Añadir un conjuro", SpellsScreen.new(_id)), "Button", "plus"))
 	return lines
 
@@ -397,13 +398,10 @@ func _build_items(hero: Dictionary) -> Array:
 	for coin: Array in COINS:
 		coins.append(_fact(coin[1], str(hero.coins[coin[0]]), _open_coins.bind(coin[0], coin[1])))
 	var lines: Array = [Ui.card([Ui.row(coins, 4)]), Ui.button("Añadir objetos", func() -> void: App.open("Añadir objetos", ItemsScreen.new(_id)), "Primary", "backpack")]
-	var groups: Array[Array] = [["Lo que llevas puesto o en la mano", []], ["En la mochila", []]]
-	for index: int in hero.items.size():
-		groups[0 if hero.items[index].get("equipped", false) else 1][1].append(_item_row(hero.items[index], index))
-	for group: Array in groups:
-		if not group[1].is_empty():
-			lines.append(Ui.label(group[0], "Heading"))
-			lines.append(Ui.column(group[1], 0))
+	var is_worn: Callable = func(index: int) -> bool: return hero.items[index].get("equipped", false)
+	var all: Array = range(hero.items.size())
+	var sorted: Array = all.filter(is_worn) + all.filter(func(index: int) -> bool: return not is_worn.call(index))
+	lines.append(PagedList.new(PagedList.cut(sorted), func(index: int) -> Control: return _item_row(hero.items[index], index), 0, open_pages, "Equipo", 0, func(index: int) -> Array: return ["Lo que llevas puesto o en la mano" if is_worn.call(index) else "En la mochila", ""]))
 	var carried: float = Hero.weight(hero)
 	var limit: int = hero.scores.fue * 15
 	lines.append(Ui.label("Peso: %d de %d kg%s" % [roundi(carried / 2.0), limit / 2, ". Vas demasiado cargado" if carried > limit else ""], "Small"))
@@ -447,7 +445,7 @@ func _build_story(hero: Dictionary) -> Array:
 	lines.append(Ui.label("Notas", "Heading"))
 	lines.append(_writing(hero.notes, 150, func(text: String) -> void: _edit({"notes": text})))
 	if not background.is_empty():
-		lines.append(_folds([["Tu trasfondo: " + background.name, background.text]]))
+		lines.append(_folds("Trasfondo", [["Tu trasfondo: " + background.name, background.text]]))
 	lines.append(Ui.button("Cambiar el retrato", _open_portrait, "Button", "camera"))
 	return lines
 

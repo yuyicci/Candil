@@ -6,6 +6,8 @@ const MAX_WIDTH: float = 720.0
 
 var content: VBoxContainer = VBoxContainer.new()
 var follows_table: bool = true
+## The page open in each long list of this screen.
+var open_pages: Dictionary[String, int] = {}
 var _frame: MarginContainer = MarginContainer.new()
 var _is_build_pending: bool = false
 

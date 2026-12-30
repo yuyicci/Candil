@@ -474,3 +474,44 @@ func test_updating_keeps_everything() -> void:
 	file.store_string(before)
 	file.close()
 
+
+func test_long_lists_are_cut_in_pages() -> void:
+	var sizes: Callable = func(count: int) -> Array: return PagedList.cut(range(count)).map(func(page: Array) -> int: return page.size())
+	_equal("listas de una página", [sizes.call(0), sizes.call(20), sizes.call(25)], [[0], [20], [25]])
+	_equal("la última página no queda casi vacía", [sizes.call(26), sizes.call(45), sizes.call(46)], [[20, 6], [20, 25], [20, 20, 6]])
+	for list: Array in [Compendium.monsters, Compendium.spells, Compendium.items, Compendium.gear]:
+		var found: Array = Compendium.find(list, "")
+		var shown: Array = []
+		for page: Array in PagedList.cut(found):
+			shown += page
+		_equal("se llega a todo lo que hay", [found.size(), shown == found], [list.size(), true])
+	var pages: Array[Array] = PagedList.cut(range(50))
+	_equal("página de cada cosa", [0, 19, 20, 49, 99].map(func(index: int) -> int: return PagedList.find_page(pages, index)), [0, 0, 1, 2, 2])
+
+
+func test_long_texts_are_cut_in_pages() -> void:
+	var blocks: Array = []
+	for index: int in 30:
+		blocks.append(["h", "Título"] if index % 5 == 3 else ["p", "a".repeat(997)])
+	var pages: Array[Array] = PagedList.cut_text(blocks)
+	var joined: Array = []
+	for page: Array in pages:
+		joined += page
+	_equal("el texto queda entero y en orden", joined, blocks)
+	_equal("varias páginas y ningún título al final", [pages.size() > 2, pages.any(func(page: Array) -> bool: return page[-1][0] == "h")], [true, false])
+	_equal("un texto corto no se corta", PagedList.cut_text(blocks.slice(0, 5)).size(), 1)
+
+
+func test_open_page_is_remembered() -> void:
+	var memory: Dictionary[String, int] = {}
+	var row: Callable = func(index: int) -> Control: return Ui.label(str(index))
+	var list: PagedList = PagedList.new(PagedList.cut(range(50)), row, 0, memory, "a", 21)
+	_equal("empieza donde está el grupo", list._page, 1)
+	list.free()
+	memory["a"] = 2
+	list = PagedList.new(PagedList.cut(range(50)), row, 0, memory, "a", 21)
+	_equal("vuelve a la página que se dejó", list._page, 2)
+	list.free()
+	list = PagedList.new(PagedList.cut(range(3)), row, 0, memory, "a")
+	_equal("si la lista encoge no se sale", [list._page, list.get_child_count()], [0, 1])
+	list.free()

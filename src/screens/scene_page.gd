@@ -34,16 +34,7 @@ func _build() -> void:
 		lines.append(_foes(guide.foes, guide.has("is_guess")))
 	if guide.has("quest"):
 		lines.append(_quest(guide.quest))
-	for block: Array in scene.body:
-		match block[0]:
-			"read":
-				lines.append(Ui.strip([Ui.row([Ui.picture("message-circle", 20, Ink.CRIMSON), Ui.label("Lee en voz alta", "Caption")], 6), _large(block[1])], Ink.CRIMSON))
-			"note":
-				lines.append(Ui.card([Ui.label(block[1], "Small")]))
-			"h":
-				lines.append(Ui.label(block[1], "Heading"))
-			_:
-				lines.append(Ui.dice_text("", block[1], func(dice: String) -> void: Table.roll(dice, scene.title, Dice.Mode.NORMAL, [] if dice.contains("d20") else TargetSheet.create_follow())))
+	lines.append(PagedList.new(PagedList.cut_text(scene.body), _block, 14, open_pages, ""))
 	if guide.has("stuck"):
 		lines.append(Ui.strip([Ui.label("Si se atascan", "Caption"), Ui.label(guide.stuck)], Ink.MOSS))
 	var map: Dictionary = _find_map(scene)
@@ -53,6 +44,18 @@ func _build() -> void:
 	if not Edition.text("scene_note").is_empty():
 		lines.append(Ui.label(Edition.text("scene_note") % scene.page, "Caption"))
 	content.add_child(Ui.margin(Ui.column(lines, 14), 16, 4))
+
+
+## A piece of the text of the book: [kind, text].
+func _block(block: Array) -> Control:
+	match block[0]:
+		"read":
+			return Ui.strip([Ui.row([Ui.picture("message-circle", 20, Ink.CRIMSON), Ui.label("Lee en voz alta", "Caption")], 6), _large(block[1])], Ink.CRIMSON)
+		"note":
+			return Ui.card([Ui.label(block[1], "Small")])
+		"h":
+			return Ui.label(block[1], "Heading")
+	return Ui.dice_text("", block[1], func(dice: String) -> void: Table.roll(dice, _place.scenes[_index].title, Dice.Mode.NORMAL, [] if dice.contains("d20") else TargetSheet.create_follow()))
 
 
 func _large(text: String) -> Label:

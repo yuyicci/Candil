@@ -3,7 +3,6 @@ extends Screen
 ## Everything that can be carried: weapons, armour, gear and magic items. With a character, tapping + adds it.
 
 const KINDS: Array[String] = ["Armas", "Armaduras", "Equipo", "Mágicos"]
-const MAX_SHOWN: int = 60
 
 var _id: String
 var _kind: int
@@ -40,11 +39,10 @@ func _fill() -> void:
 		_kind = index
 		_fill()))
 	Ui.clear(_results)
-	var found: Array = Compendium.find(Compendium.items if _kind == 3 else Compendium.gear, _query, MAX_SHOWN, _is_wanted)
+	var found: Array = Compendium.find(Compendium.items if _kind == 3 else Compendium.gear, _query, _is_wanted)
 	if found.is_empty():
 		_results.add_child(Ui.label("No hay nada así aquí. Prueba en otro grupo.", "Small"))
-	for one: Dictionary in found:
-		_results.add_child(_row(one))
+	_results.add_child(PagedList.new(PagedList.cut(found), _row, 8, open_pages, "%d/%s" % [_kind, _query]))
 
 
 func _is_wanted(one: Dictionary) -> bool:

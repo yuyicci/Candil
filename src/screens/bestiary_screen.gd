@@ -59,11 +59,10 @@ func _on_text_changed(text: String) -> void:
 
 func _search() -> void:
 	Ui.clear(_results)
-	var found: Array = Compendium.find(Compendium.monsters, _query, 40, _is_wanted)
+	var found: Array = Compendium.find(Compendium.monsters, _query, _is_wanted)
 	if found.is_empty():
 		_results.add_child(Ui.label("No hay ninguno así." + (" Prueba a quitar «Con dibujo» para buscar en todos los libros." if _only_art else " Prueba con otra palabra."), "Small"))
-	for monster: Dictionary in found:
-		_results.add_child(_row(monster))
+	_results.add_child(PagedList.new(PagedList.cut(found), _row, 10, open_pages, "%d/%s/%s" % [_range, _only_art, _query]))
 
 
 func _is_wanted(monster: Dictionary) -> bool:

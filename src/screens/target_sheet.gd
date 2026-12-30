@@ -4,6 +4,7 @@ extends VBoxContainer
 
 var _amount: int
 var _is_halved: bool = false
+var _open_pages: Dictionary[String, int] = {}
 
 
 ## What to offer after a damage roll, or nothing when there is no fight.
@@ -29,16 +30,13 @@ func _build() -> void:
 	add_child(Ui.button("Mitad de daño", func() -> void:
 		_is_halved = not _is_halved
 		_build(), "ChipOn" if _is_halved else "Chip"))
-	var rows: Array = []
-	for fighter: Dictionary in Table.state.data.combat.list:
-		var body: Dictionary = Table.state.get_body(fighter)
-		if body.hp > 0:
-			rows.append(Ui.tappable(Ui.row([CombatScreen.create_portrait(fighter, 40), Ui.label(CombatScreen.get_name_of(fighter), "Strong"), Ui.label("%d / %d" % [body.hp, body.max_hp], "Small", false)], 10), _apply.bind(fighter, amount), 5))
-	var list: ScrollContainer = ScrollContainer.new()
-	list.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
-	list.custom_minimum_size.y = minf(340.0, rows.size() * 54.0)
-	list.add_child(Ui.column(rows, 2))
-	add_child(list)
+	var standing: Array = Table.state.data.combat.list.filter(func(fighter: Dictionary) -> bool: return Table.state.get_body(fighter).hp > 0)
+	add_child(PagedList.new(PagedList.cut(standing), _row.bind(amount), 2, _open_pages, ""))
+
+
+func _row(fighter: Dictionary, amount: int) -> Control:
+	var body: Dictionary = Table.state.get_body(fighter)
+	return Ui.tappable(Ui.row([CombatScreen.create_portrait(fighter, 40), Ui.label(CombatScreen.get_name_of(fighter), "Strong"), Ui.label("%d / %d" % [body.hp, body.max_hp], "Small", false)], 10), _apply.bind(fighter, amount), 5)
 
 
 func _apply(fighter: Dictionary, amount: int) -> void:

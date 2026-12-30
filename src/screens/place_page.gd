@@ -53,22 +53,27 @@ func _fill() -> void:
 	var scenes: Array = _place.scenes
 	if not _query.is_empty():
 		var found: Array = range(scenes.size()).filter(func(index: int) -> bool: return Compendium.simplify(scenes[index].title).contains(_query))
-		for index: int in found:
-			_rows.add_child(_scene_row(scenes[index], index))
+		_rows.add_child(PagedList.new(PagedList.cut(found), _scene_row, 0, open_pages, "/" + _query))
 		if found.is_empty():
 			_rows.add_child(Ui.label("Ningún apartado se llama así. Prueba con otra palabra o con el número del mapa.", "Small"))
 		return
 	var starts: Array = range(scenes.size()).filter(func(index: int) -> bool: return index == 0 or scenes[index].get("section", false))
 	if starts.size() < 3 or scenes.size() <= LONG:
-		starts = []
-		for index: int in scenes.size():
-			_rows.add_child(_scene_row(scenes[index], index))
-	for at: int in starts.size():
+		_rows.add_child(PagedList.new(PagedList.cut(range(scenes.size())), _scene_row, 0, open_pages, "", _find_now()))
+		return
+	var now: int = starts.filter(func(first: int) -> bool: return first <= _find_now()).size() - 1
+	_rows.add_child(PagedList.new(PagedList.cut(range(starts.size())), func(at: int) -> Control:
 		var first: int = starts[at]
 		var last: int = starts[at + 1] if at + 1 < starts.size() else scenes.size()
-		_rows.add_child(_scene_row(scenes[first], first))
-		if last - first > 1:
-			_rows.add_child(_section(first, last))
+		return Ui.column([_scene_row(first), _section(first, last) if last - first > 1 else null], 0), 0, open_pages, "", maxi(0, now)))
+
+
+## Where the group is, or the first scene when it is somewhere else.
+func _find_now() -> int:
+	for index: int in _place.scenes.size():
+		if AdventureScreen.key_of(_place, _place.scenes[index]) == Table.state.data.scene:
+			return index
+	return 0
 
 
 ## What belongs to a section, folded unless the group is there now.
@@ -86,15 +91,15 @@ func _section(first: int, last: int) -> Control:
 		_fill(), "Chip")]
 	(rows[0] as Control).size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
 	if is_open:
-		for index: int in range(first + 1, last):
-			rows.append(_scene_row(_place.scenes[index], index))
+		rows.append(PagedList.new(PagedList.cut(range(first + 1, last)), _scene_row, 0, open_pages, str(first), maxi(0, _find_now() - first - 1)))
 	var inside: MarginContainer = Ui.margin(Ui.column(rows, 0), 0, 0)
 	inside.add_theme_constant_override("margin_left", 44)
 	inside.add_theme_constant_override("margin_bottom", 8)
 	return inside
 
 
-func _scene_row(scene: Dictionary, index: int) -> Control:
+func _scene_row(index: int) -> Control:
+	var scene: Dictionary = _place.scenes[index]
 	var key: String = AdventureScreen.key_of(_place, scene)
 	var is_done: bool = Table.state.data.scenes_done.has(key)
 	var guide: Dictionary = Compendium.get_guide(_place, scene)
