@@ -1,0 +1,344 @@
+[
+ {
+  "name": "Guarda de caminos",
+  "skills": [
+   "Percepción",
+   "Supervivencia"
+  ],
+  "text": [
+   "Has pasado años vigilando un camino, un puente o un paso de montaña. Conoces a los arrieros por el ruido de su carro y sabes cuándo un silencio no es normal."
+  ],
+  "tools": "",
+  "languages": "uno de tu elección.",
+  "gear": "un farol, un silbato, una manta, ropas de viaje y una bolsa con 10 po.",
+  "feature": "Gente de paso",
+  "feature_text": [
+   "Quien viaja a menudo te reconoce o ha oído hablar de ti. En cualquier camino transitado puedes averiguar quién ha pasado en los últimos días y conseguir sitio junto a una hoguera."
+  ],
+  "traits": [
+   "Cuento a la gente que entra y a la que sale. Siempre.",
+   "Duermo ligero y con las botas puestas.",
+   "Tengo una historia para cada curva del camino.",
+   "Me fío antes de una mula que de un extraño."
+  ],
+  "ideals": [
+   "Deber. Alguien tiene que quedarse despierto (legal).",
+   "Hospitalidad. A quien llega con frío se le abre (bueno).",
+   "Libertad. Los caminos no son de nadie (caótico)."
+  ],
+  "bonds": [
+   "Una noche dejé pasar a quien no debía, y quiero arreglarlo.",
+   "Mi compañera de guardia desapareció y sigo buscándola.",
+   "Guardo la llave de un puesto que ya no existe."
+  ],
+  "flaws": [
+   "Sospecho de todo el mundo, también de quien me ayuda.",
+   "Bebo para no dormirme.",
+   "No sé obedecer a quien no ha pisado barro."
+  ]
+ },
+ {
+  "name": "Aprendiz de botica",
+  "skills": [
+   "Medicina",
+   "Naturaleza"
+  ],
+  "text": [
+   "Creciste entre tarros, morteros y gente que tosía. Sabes qué planta baja la fiebre y cuál la sube, y has visto lo bastante como para no asustarte de la sangre."
+  ],
+  "tools": "útiles de herborista.",
+  "languages": "",
+  "gear": "un mortero, un cuaderno de plantas, vendas, ropas comunes y una bolsa con 10 po.",
+  "feature": "Manos que curan",
+  "feature_text": [
+   "En los pueblos te reciben bien en cuanto dices a qué te dedicas. Por atender a los enfermos una tarde, tu grupo puede comer y dormir gratis, y alguien te contará lo que preocupa al lugar."
+  ],
+  "traits": [
+   "Huelo la comida antes de probarla.",
+   "Pregunto por la salud a todo el mundo, también a mis enemigos.",
+   "Apunto cada planta nueva en un cuaderno.",
+   "Hablo a los heridos como si fueran niños."
+  ],
+  "ideals": [
+   "Vida. Toda vida merece un intento (bueno).",
+   "Saber. Entender una enfermedad ya es media cura (neutral).",
+   "Precio. Quien puede pagar, paga (legal)."
+  ],
+  "bonds": [
+   "Mi maestra enfermó de algo que no supe reconocer.",
+   "Le debo la vida a una persona a la que no pude cobrar.",
+   "Busco una flor que quizá no exista."
+  ],
+  "flaws": [
+   "Pruebo remedios nuevos sin avisar.",
+   "No soporto que me digan que descanse.",
+   "Prometo curas que no sé hacer."
+  ]
+ },
+ {
+  "name": "Escriba",
+  "skills": [
+   "Historia",
+   "Investigación"
+  ],
+  "text": [
+   "Has copiado contratos, cartas de amor y sentencias. Sabes encontrar un nombre en un archivo y una mentira en una firma."
+  ],
+  "tools": "",
+  "languages": "dos de tu elección.",
+  "gear": "pluma, tinta, diez hojas de papel, un sello de cera, ropas de calidad y una bolsa con 10 po.",
+  "feature": "Puertas de papel",
+  "feature_text": [
+   "Sabes cómo pedir las cosas a archiveros, notarios y bibliotecarios. En una ciudad consigues ver documentos que no son secretos, y sabes a quién preguntar por los que sí lo son."
+  ],
+  "traits": [
+   "Corrijo las faltas de los carteles.",
+   "Leo mientras camino. A veces me caigo.",
+   "Tengo mala memoria para las caras y perfecta para las fechas.",
+   "Escribo cartas que no envío."
+  ],
+  "ideals": [
+   "Verdad. Lo escrito debe ser cierto (legal).",
+   "Curiosidad. Si está cerrado, será por algo (caótico).",
+   "Memoria. Nadie merece ser olvidado (bueno)."
+  ],
+  "bonds": [
+   "Copié un documento falso y alguien pagó por ello.",
+   "Falta una página de un libro, y sé quién la tiene.",
+   "Escribo la historia de mi familia y no me gusta lo que encuentro."
+  ],
+  "flaws": [
+   "Creo más a un papel que a una persona.",
+   "No sé callarme un dato.",
+   "Me quedo los libros que me prestan."
+  ]
+ },
+ {
+  "name": "Contrabandista",
+  "skills": [
+   "Engaño",
+   "Sigilo"
+  ],
+  "text": [
+   "Pasaste cosas de un lado a otro sin que nadie preguntara. Conoces caletas, carros con doble fondo y guardias con hijos que alimentar."
+  ],
+  "tools": "vehículos acuáticos.",
+  "languages": "",
+  "gear": "una capa oscura, una baraja, ropas comunes con bolsillos ocultos y una bolsa con 15 po.",
+  "feature": "Rutas sin nombre",
+  "feature_text": [
+   "Cerca de una costa, un río o una frontera sabes encontrar a quien mueve mercancía sin permiso. Pueden llevaros, esconderos o guardar algo por vosotros. El favor habrá que devolverlo."
+  ],
+  "traits": [
+   "Me siento siempre de cara a la puerta.",
+   "Sonrío más cuanto más nervio tengo.",
+   "Nunca digo una cantidad exacta.",
+   "Conozco tres salidas de cualquier taberna."
+  ],
+  "ideals": [
+   "Lealtad. No se vende a los tuyos (neutral).",
+   "Libertad. Una frontera es solo una raya (caótico).",
+   "Reparto. Lo que sobra a unos falta a otros (bueno)."
+  ],
+  "bonds": [
+   "Perdí una carga que no era mía.",
+   "Alguien fue a la cárcel en mi lugar.",
+   "Mi barca sigue esperándome en una cala."
+  ],
+  "flaws": [
+   "Miento por costumbre, incluso sin motivo.",
+   "No resisto un trato demasiado bueno.",
+   "Si hay guardias, me pongo a correr."
+  ]
+ },
+ {
+  "name": "Feriante",
+  "skills": [
+   "Interpretación",
+   "Juego de manos"
+  ],
+  "text": [
+   "Vienes de los carros, las lonas y las trompetas. Has sido equilibrista, vendedor de elixires o la parte de atrás de un caballo de tela."
+  ],
+  "tools": "un instrumento musical.",
+  "languages": "",
+  "gear": "un traje de función, tres pelotas, un instrumento musical, ropas comunes y una bolsa con 10 po.",
+  "feature": "El espectáculo es bienvenido",
+  "feature_text": [
+   "En pueblos y posadas puedes actuar a cambio de cena y techo para tu grupo. Mientras todos miran, tus amigos tienen un buen rato sin que nadie les haga caso."
+  ],
+  "traits": [
+   "Anuncio a mis compañeros como si salieran a escena.",
+   "Practico trucos con lo que tenga en las manos.",
+   "No sé estar en silencio más de un minuto.",
+   "Colecciono aplausos: me acuerdo de todos."
+  ],
+  "ideals": [
+   "Alegría. La gente necesita reírse (bueno).",
+   "Asombro. Lo imposible se ensaya (caótico).",
+   "Compañía. La función no se suspende (legal)."
+  ],
+  "bonds": [
+   "Mi feria se disolvió y quiero volver a reunirla.",
+   "Un truco salió mal y alguien resultó herido.",
+   "Aprendí todo de una persona que me robó el número."
+  ],
+  "flaws": [
+   "Exagero cada historia.",
+   "No soporto que otro llame más la atención.",
+   "Apuesto a cosas que no sé hacer."
+  ]
+ },
+ {
+  "name": "Veterano de frontera",
+  "skills": [
+   "Atletismo",
+   "Intimidación"
+  ],
+  "text": [
+   "Serviste en una guarnición lejos de todo, donde el enemigo era la nieve, el hambre y, algunas noches, otra cosa. Sobrevivir te enseñó más que pelear."
+  ],
+  "tools": "un tipo de juego.",
+  "languages": "",
+  "gear": "una insignia gastada, un juego de dados, una manta gruesa, ropas comunes y una bolsa con 10 po.",
+  "feature": "Quien estuvo allí",
+  "feature_text": [
+   "Otros soldados te reconocen por cómo te sientas. Te dejan entrar en cuarteles y campamentos tranquilos, y comparten contigo noticias, un sitio y una comida."
+  ],
+  "traits": [
+   "Como deprisa y sin levantar la vista.",
+   "Reparto el peso de las mochilas de todos.",
+   "Bromeo justo antes del peligro.",
+   "No cuento lo que vi; cuento el tiempo que hacía."
+  ],
+  "ideals": [
+   "Los míos. Nadie se queda atrás (bueno).",
+   "Disciplina. El miedo se ordena (legal).",
+   "Fuerza. Quien aguanta, decide (neutral)."
+  ],
+  "bonds": [
+   "Llevo la carta de alguien que no volvió.",
+   "Mi fuerte cayó, y yo estaba de permiso.",
+   "Una persona del otro bando me perdonó la vida."
+  ],
+  "flaws": [
+   "Doy órdenes sin darme cuenta.",
+   "No sé pedir ayuda.",
+   "Un ruido fuerte y dejo de estar aquí."
+  ]
+ },
+ {
+  "name": "Pastor de altura",
+  "skills": [
+   "Trato con animales",
+   "Supervivencia"
+  ],
+  "text": [
+   "Has pasado más veranos con ovejas que con personas. Sabes leer las nubes, silbar tres órdenes distintas y esperar."
+  ],
+  "tools": "",
+  "languages": "uno de tu elección.",
+  "gear": "un cayado, una campanilla, una manta de lana, ropas de viaje y una bolsa con 5 po.",
+  "feature": "Refugios de piedra",
+  "feature_text": [
+   "En montes y prados encuentras siempre un lugar donde pasar la noche a cubierto, y reconoces las sendas del ganado, que nunca llevan a un precipicio."
+  ],
+  "traits": [
+   "Hablo a los animales antes que a las personas.",
+   "Contesto tarde, pero contesto.",
+   "Miro el cielo antes de decidir nada.",
+   "Me pierdo en las ciudades."
+  ],
+  "ideals": [
+   "Paciencia. Lo que tiene que venir, viene (neutral).",
+   "Cuidado. Lo pequeño se protege (bueno).",
+   "Costumbre. Las cosas se hacen como siempre por algo (legal)."
+  ],
+  "bonds": [
+   "Un lobo se llevó algo más que una oveja.",
+   "Mi perro me espera en casa de mi hermana.",
+   "Encontré algo enterrado en el prado y lo volví a tapar."
+  ],
+  "flaws": [
+   "Creo que la gente se comporta como un rebaño.",
+   "Me cuesta muchísimo decir lo que siento.",
+   "Me duermo en las conversaciones largas."
+  ]
+ },
+ {
+  "name": "De casa venida a menos",
+  "skills": [
+   "Persuasión",
+   "Historia"
+  ],
+  "text": [
+   "Tu apellido abría puertas. Ahora abre cartas de deudas. Conservas los modales, un retrato que nadie quiso comprar y la costumbre de no quejarte."
+  ],
+  "tools": "",
+  "languages": "uno de tu elección.",
+  "gear": "ropas de calidad algo gastadas, un anillo de sellar, un retrato pequeño y una bolsa con 15 po.",
+  "feature": "Un apellido que aún suena",
+  "feature_text": [
+   "La gente de buena familia recuerda a la tuya. Consigues que te reciban una vez, y que te escuchen con educación. Que te ayuden ya depende de ti."
+  ],
+  "traits": [
+   "Agradezco todo, hasta los insultos.",
+   "Llevo la ropa remendada y perfectamente limpia.",
+   "Sé qué tenedor se usa y me da igual.",
+   "Digo «en mi casa» de una casa que ya no es mía."
+  ],
+  "ideals": [
+   "Honor. La palabra es lo único que no se embarga (legal).",
+   "Justicia. Lo que tuvimos no era solo nuestro (bueno).",
+   "Ambición. Volveré a esa casa por la puerta grande (neutral)."
+  ],
+  "bonds": [
+   "Alguien arruinó a mi familia a propósito.",
+   "Cuido a una persona que sirvió en mi casa.",
+   "Busco una joya que se vendió por error."
+  ],
+  "flaws": [
+   "Prefiero pasar hambre a reconocerlo.",
+   "Juzgo por los modales.",
+   "Gasto el dinero en cuanto lo tengo."
+  ]
+ },
+ {
+  "name": "Buscador de ruinas",
+  "skills": [
+   "Arcanos",
+   "Percepción"
+  ],
+  "text": [
+   "Entraste por primera vez en una tumba por una apuesta y no has dejado de bajar escaleras. Sabes que casi todo lo que brilla está pegado a algo peor."
+  ],
+  "tools": "",
+  "languages": "uno de tu elección.",
+  "gear": "una palanqueta, tizas, un cuaderno de dibujos, ropas de viaje y una bolsa con 10 po.",
+  "feature": "Ojo de anticuario",
+  "feature_text": [
+   "Ante una ruina o un objeto antiguo sabes decir de qué época es y para qué servía, y en cualquier ciudad encuentras a quien compra ese tipo de cosas sin preguntar mucho."
+  ],
+  "traits": [
+   "Toco las paredes al andar.",
+   "Colecciono puertas: las dibujo todas.",
+   "Me aburro al aire libre.",
+   "Llamo «hallazgo» a cualquier cosa rota."
+  ],
+  "ideals": [
+   "Descubrir. Alguien tiene que ser el primero (caótico).",
+   "Respeto. A los muertos se les pide permiso (legal).",
+   "Compartir. Un tesoro escondido no sirve a nadie (bueno)."
+  ],
+  "bonds": [
+   "Dejé a alguien dentro de una ruina.",
+   "Tengo medio mapa. Sé quién tiene la otra mitad.",
+   "Un objeto que vendí ha empezado a aparecer en mis sueños."
+  ],
+  "flaws": [
+   "Si pone «no abrir», abro.",
+   "Digo que es seguro sin saberlo.",
+   "Me quedo una cosa pequeña de cada sitio."
+  ]
+ }
+]

@@ -1,0 +1,330 @@
+{
+ "before": [
+  [
+   "Repasa solo lo próximo",
+   "Lee las tres o cuatro escenas que os dará tiempo a jugar. No hace falta más."
+  ],
+  [
+   "Piensa un momento para cada personaje",
+   "Una frase por jugador: algo que hoy le permita lucirse o que tenga que ver con su pasado."
+  ],
+  [
+   "Prepara tres nombres",
+   "Los jugadores hablarán con quien no esperas. En «Inventar algo» tienes nombres listos."
+  ],
+  [
+   "Decide cómo terminar hoy",
+   "Para en un momento emocionante: se abre una puerta, aparece un enemigo, llega una carta. Todos querrán volver."
+  ],
+  [
+   "Conecta los móviles",
+   "En «Conectar jugadores». Que cada uno abra su personaje y lo revise."
+  ]
+ ],
+ "start": [
+  [
+   "Resume lo anterior entre todos",
+   "Pide a un jugador que lo cuente y da Inspiración a quien lo haga."
+  ],
+  [
+   "Describe con tres sentidos",
+   "Qué se ve, qué se oye y a qué huele. Tres frases y pregunta: «¿qué hacéis?»"
+  ],
+  [
+   "Empieza con acción",
+   "Si no sabes cómo arrancar, haz que pase algo: alguien grita, algo se rompe, llega un mensajero."
+  ]
+ ],
+ "during": [
+  [
+   "Di que sí, y añade algo",
+   "«Sí, pero…» y «no, pero…» hacen avanzar la historia. Un «no» a secas la para."
+  ],
+  [
+   "Pide tiradas solo si fallar importa",
+   "Si al fallar no pasa nada, que lo consigan sin tirar."
+  ],
+  [
+   "Pregunta a quien habla poco",
+   "«¿Qué está haciendo tu personaje mientras tanto?»"
+  ],
+  [
+   "Que cuenten sus golpes finales",
+   "Cuando un enemigo cae, pregunta: «¿cómo lo haces?»"
+  ],
+  [
+   "Que todos participen",
+   "Pasa de un personaje a otro cada pocos minutos, sobre todo si el grupo se separa."
+  ],
+  [
+   "Haced una pausa cada hora y media",
+   "Diez minutos bastan. Aprovecha para mirar lo que viene después."
+  ]
+ ],
+ "stuck": [
+  [
+   "No saben qué hacer",
+   "Recuérdales sus misiones y ofrece dos caminos claros. O que alguien los busque."
+  ],
+  [
+   "Llevan mucho rato con el plan",
+   "Mete prisa: «oís pasos que se acercan»."
+  ],
+  [
+   "El combate se hace largo",
+   "Los enemigos que van perdiendo huyen, se rinden o hacen algo desesperado."
+  ],
+  [
+   "Han ido a un sitio que no preparaste",
+   "Pide cinco minutos, o usa «Inventar algo» y sigue."
+  ],
+  [
+   "Es demasiado difícil",
+   "Llega un aliado, el enemigo quiere hablar o, si pierden, acaban prisioneros en vez de muertos."
+  ],
+  [
+   "Es demasiado fácil",
+   "Haz que lleguen refuerzos o dale más puntos de golpe al jefe."
+  ],
+  [
+   "No recuerdas una regla",
+   "Pide un d20 contra dificultad 10, 15 o 20, sigue jugando y mírala después."
+  ],
+  [
+   "Dos jugadores se enfadan",
+   "Para la partida y habladlo fuera del juego. Lo primero es que todos lo pasen bien."
+  ]
+ ],
+ "end": [
+  [
+   "Cierra con una pregunta",
+   "«¿Qué es lo primero que haréis la próxima vez?» Así ya sabes qué preparar."
+  ],
+  [
+   "Reparte recompensas",
+   "Objetos, dinero y, si toca, un nivel. Lo normal es subir al terminar un lugar importante."
+  ],
+  [
+   "Pregunta por el mejor momento",
+   "Que cada uno diga el suyo. Así sabrás qué repetir."
+  ],
+  [
+   "Escribe dos líneas en el diario",
+   "Hazlo ahora, que lo tenéis fresco."
+  ]
+ ],
+ "player": [
+  [
+   "Di lo que quieres conseguir",
+   "«Quiero distraer al guardia» ayuda más que «tiro Engaño»."
+  ],
+  [
+   "Habla como tu personaje",
+   "O en tercera persona: «Nara le grita que se vaya». Las dos valen."
+  ],
+  [
+   "Usa tu historia",
+   "Lo que crees, lo que te importa y tu defecto son buenas excusas para meterte en líos divertidos."
+  ],
+  [
+   "Ayuda a que otros brillen",
+   "Pregunta a otro personaje su opinión. La acción Ayudar da ventaja."
+  ],
+  [
+   "Piensa tu turno antes de que llegue",
+   "Así los combates van mucho más rápido."
+  ],
+  [
+   "Toma notas",
+   "Con apuntar un nombre y una sospecha por sesión es suficiente."
+  ]
+ ],
+ "narrate": [
+  "Describe la cara del enemigo al atacar.",
+  "¿Qué se oye en este momento?",
+  "Que el enemigo use algo del lugar: una mesa, una rama, una cuerda.",
+  "Si el enemigo va perdiendo, ¿huye, se rinde o se enfurece?",
+  "Que el enemigo diga una frase antes de atacar.",
+  "Si un enemigo cae, deja que el jugador cuente cómo.",
+  "Ataca a alguien distinto que en el turno anterior."
+ ],
+ "turn": [
+  "¿Hay algo en el lugar que puedas usar? Pregunta al GM.",
+  "Puedes moverte, actuar y volver a moverte.",
+  "Si un aliado está junto al mismo enemigo, atacad a la vez.",
+  "Di una frase de tu personaje mientras actúas.",
+  "¿Alguien necesita ayuda o cura?",
+  "¿No sabes qué hacer? Esquivar o Ayudar siempre sirven.",
+  "Recuerda tu acción adicional, si tienes."
+ ],
+ "invent": {
+  "Nombre de persona": [
+   [
+    "Alda",
+    "Bruno",
+    "Cira",
+    "Dorian",
+    "Elira",
+    "Fausto",
+    "Greta",
+    "Hugo",
+    "Isolda",
+    "Jarek",
+    "Kalia",
+    "Lucan",
+    "Mirta",
+    "Nestor",
+    "Odalia",
+    "Perrin",
+    "Rosalba",
+    "Silas",
+    "Tamsin",
+    "Ulric",
+    "Vera",
+    "Wendel",
+    "Yara",
+    "Zoilo"
+   ],
+   [
+    "del Molino",
+    "Piedrafría",
+    "Manosucia",
+    "Tresdedos",
+    "Valdeplata",
+    "Tuercebotas",
+    "Buenaventura",
+    "Cuervonegro",
+    "de la Ribera",
+    "Pasolargo",
+    "Ojogris",
+    "Carbonero"
+   ]
+  ],
+  "Nombre de taberna": [
+   [
+    "El Dragón",
+    "La Sirena",
+    "El Grifo",
+    "El Goblin",
+    "La Jarra",
+    "El Oso",
+    "La Bruja",
+    "El Enano",
+    "El Gallo",
+    "La Luna"
+   ],
+   [
+    "Durmiente",
+    "de Plata",
+    "Sonriente",
+    "sin Cabeza",
+    "del Camino",
+    "Errante",
+    "de Tres Patas",
+    "Feliz",
+    "Gigante",
+    "del Puente"
+   ]
+  ],
+  "Rumor": [
+   [
+    "Un pastor jura que",
+    "La tabernera dice que",
+    "Un niño ha visto que",
+    "El herrero cree que"
+   ],
+   [
+    "las ovejas desaparecen",
+    "se oyen cánticos",
+    "alguien paga oro por mapas viejos",
+    "han abierto una tumba",
+    "un extraño pregunta por vosotros"
+   ],
+   [
+    "cerca del molino.",
+    "cada noche de luna nueva.",
+    "desde que llegó el circo.",
+    "bajo el puente.",
+    "y nadie quiere hablar de ello."
+   ]
+  ],
+  "Manía de un personaje": [
+   [
+    "Habla en susurros",
+    "Se ríe de sus propios chistes",
+    "Nunca mira a los ojos",
+    "Come todo el rato",
+    "Repite la última palabra",
+    "Llama a todos «querido»",
+    "Colecciona botones",
+    "Tiene miedo a los gatos"
+   ],
+   [
+    "y quiere que le devuelvan un favor.",
+    "y debe dinero a alguien peligroso.",
+    "y oculta de dónde viene.",
+    "y busca a su hermana.",
+    "y sueña con ser aventurero."
+   ]
+  ],
+  "Complicación": [
+   [
+    "Empieza a llover con fuerza",
+    "Se apagan las luces",
+    "El suelo tiembla",
+    "Se oye un grito",
+    "Llega un mensajero sin aliento"
+   ],
+   [
+    "y alguien aprovecha para robar algo.",
+    "y descubrís que os han seguido.",
+    "y la salida queda cortada.",
+    "y alguien pide ayuda a voces.",
+    "y era la señal para una emboscada.",
+    "y hay que darse mucha prisa."
+   ]
+  ],
+  "Botín curioso": [
+   [
+    "Una llave de hueso",
+    "Un anillo que siempre está frío",
+    "Un dado cargado",
+    "Un retrato de uno de vosotros",
+    "Una carta sin abrir",
+    "Una flauta muda",
+    "Un mapa de un lugar desconocido",
+    "Una moneda con dos caras"
+   ],
+   [
+    "dentro de una bolsa de seda.",
+    "con un nombre escrito.",
+    "que hace ruido por las noches.",
+    "que alguien está buscando.",
+    "dentro de un pan duro."
+   ]
+  ],
+  "Olor, luz y sonido": [
+   [
+    "Huele a tierra mojada,",
+    "Huele a hierro,",
+    "Huele a pan,",
+    "Huele a humo viejo,",
+    "Huele a mar,"
+   ],
+   [
+    "la luz tiembla",
+    "apenas se ve",
+    "todo brilla",
+    "las sombras son largas"
+   ],
+   [
+    "y se oye gotear agua.",
+    "y no se oye nada, ni pájaros.",
+    "y alguien tararea lejos.",
+    "y cruje la madera."
+   ]
+  ]
+ },
+ "party_xp": "Cuándo subir de nivel: al 2 después de la noche en Vadogrís, y al 3 al salir del molino hundido.",
+ "party_level": "Cuándo subir de nivel: lo más sencillo es que suban todos juntos al terminar un capítulo o un lugar importante."
+}

@@ -1,0 +1,905 @@
+[
+ {
+  "id": "bauer-hermano-martin",
+  "by": "John Bauer",
+  "title": "Broder Martin",
+  "date": "1913",
+  "page": "https://commons.wikimedia.org/wiki/File:Broder_Martin_by_John_Bauer_1913.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Broder_Martin_by_John_Bauer_1913.jpg",
+  "width": 666,
+  "uses": [
+   {
+    "to": "adventure/portada",
+    "cut": [
+     0,
+     0.36,
+     1,
+     1
+    ]
+   },
+   {
+    "to": "heroes/clerigo",
+    "cut": [
+     0.02,
+     0.42,
+     0.5,
+     1
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "bauer-caballero",
+  "by": "John Bauer",
+  "title": "En riddare red fram",
+  "date": "1915",
+  "page": "https://commons.wikimedia.org/wiki/File:En_riddare_red_fram_(A_knight_rode_on)_by_John_Bauer.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/En_riddare_red_fram_%28A_knight_rode_on%29_by_John_Bauer.jpg",
+  "width": 2867,
+  "uses": [
+   {
+    "to": "scenes/campamento",
+    "cut": [
+     0.22,
+     0,
+     0.93,
+     1
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "bauer-viejo-trol",
+  "by": "John Bauer",
+  "title": "Ett gammalt bergtroll",
+  "date": "1904",
+  "page": "https://commons.wikimedia.org/wiki/File:Ett_gammalt_bergtroll.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Ett_gammalt_bergtroll.jpg",
+  "width": 894,
+  "uses": [
+   {
+    "to": "heroes/semiorco",
+    "cut": [
+     0.14,
+     0.05,
+     0.86,
+     0.9
+    ]
+   },
+   {
+    "to": "monsters/trol",
+    "cut": [
+     0.14,
+     0.05,
+     0.86,
+     0.9
+    ],
+    "kinds": [
+     "Troll"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "bauer-ofrenda",
+  "by": "John Bauer",
+  "title": "Nils offer",
+  "date": "",
+  "page": "https://commons.wikimedia.org/wiki/File:JOHN_BAUER_%27Nilas_offer,_Julbocken_(III)%27.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/JOHN_BAUER_%27Nilas_offer%2C_Julbocken_%28III%29%27.jpg",
+  "width": 2493,
+  "uses": [
+   {
+    "to": "heroes/monje",
+    "cut": [
+     0.46,
+     0,
+     1,
+     1
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "bauer-cabra",
+  "by": "John Bauer",
+  "title": "Julbocken",
+  "date": "1912",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Bauer_Julbock.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/John_Bauer_Julbock.jpg",
+  "width": 3945,
+  "uses": [
+   {
+    "to": "heroes/gnomo",
+    "cut": [
+     0.1,
+     0.15,
+     0.95,
+     0.95
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "bauer-serpiente",
+  "by": "John Bauer",
+  "title": "Ilustración de 1911 (guerrero y serpiente)",
+  "date": "1911",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Bauer,_1911_(cropped).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/John_Bauer%2C_1911_%28cropped%29.jpg",
+  "width": 3750,
+  "uses": [
+   {
+    "to": "scenes/batalla"
+   },
+   {
+    "to": "monsters/serpiente",
+    "kinds": [
+     "Monstruosidad",
+     "Serpiente constrictora",
+     "Serpiente constrictora gigante",
+     "Serpiente venenosa",
+     "Serpiente venenosa gigante",
+     "Serpiente voladora"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "bauer-jinete",
+  "by": "John Bauer",
+  "title": "Då och då tog tomten tag i tyglarna",
+  "date": "",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Bauer-D%C3%A5_och_d%C3%A5_tog_tomten_tag_i_tyglarna.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/John_Bauer-D%C3%A5_och_d%C3%A5_tog_tomten_tag_i_tyglarna.jpg",
+  "width": 2008,
+  "uses": [
+   {
+    "to": "scenes/viaje"
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "bauer-lena",
+  "by": "John Bauer",
+  "title": "Lena och riddaren dansa",
+  "date": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Lena_och_riddaren_dansa_(Lena_dances_with_the_knight)_by_John_Bauer_1915.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Lena_och_riddaren_dansa_%28Lena_dances_with_the_knight%29_by_John_Bauer_1915.jpg",
+  "width": 3403,
+  "uses": [
+   {
+    "to": "monsters/hadas",
+    "cut": [
+     0.05,
+     0.3,
+     0.95,
+     1
+    ],
+    "kinds": [
+     "Feérico"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "bauer-matts",
+  "by": "John Bauer",
+  "title": "Matts",
+  "date": "1903",
+  "page": "https://commons.wikimedia.org/wiki/File:Matts_by_John_Bauer_1903.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Matts_by_John_Bauer_1903.jpg",
+  "width": 892,
+  "uses": [
+   {
+    "to": "heroes/mediano",
+    "cut": [
+     0.12,
+     0.05,
+     0.75,
+     1
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "bauer-duendes",
+  "by": "John Bauer",
+  "title": "Men hur kommer man in i berget?",
+  "date": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Men_hur_kommer_man_in_i_berget,_fr%C3%A5gade_tomtepojken.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Men_hur_kommer_man_in_i_berget%2C_fr%C3%A5gade_tomtepojken.jpg",
+  "width": 1371,
+  "uses": [
+   {
+    "to": "adventure/goblins"
+   },
+   {
+    "to": "monsters/goblins",
+    "cut": [
+     0,
+     0.25,
+     1,
+     1
+    ],
+    "kinds": [
+     "Goblin",
+     "Osgo",
+     "Hobgoblin"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "bauer-gansos",
+  "by": "John Bauer",
+  "title": "Nils Holgersson, tomo 1",
+  "date": "1906",
+  "page": "https://commons.wikimedia.org/wiki/File:Nils_Holgersson_band_1-I_fara_f%C3%B6r_s%C3%A4lar.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Nils_Holgersson_band_1-I_fara_f%C3%B6r_s%C3%A4lar.jpg",
+  "width": 831,
+  "uses": [
+   {
+    "to": "monsters/bandada",
+    "cut": [
+     0.02,
+     0.02,
+     0.98,
+     0.6
+    ],
+    "kinds": [
+     "Enjambre",
+     "Águila",
+     "Águila gigante",
+     "Búho",
+     "Búho gigante",
+     "Buitre",
+     "Buitre gigante",
+     "Cuervo",
+     "Halcón",
+     "Halcón sangriento",
+     "Pico de hacha"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "bauer-oso",
+  "by": "John Bauer",
+  "title": "Stackars lilla Basse!",
+  "date": "1912",
+  "page": "https://commons.wikimedia.org/wiki/File:Stackars_lilla_Basse!.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Stackars_lilla_Basse%21.jpg",
+  "width": 3108,
+  "uses": [
+   {
+    "to": "heroes/druida",
+    "cut": [
+     0,
+     0.3,
+     0.75,
+     1
+    ]
+   },
+   {
+    "to": "monsters/oso",
+    "cut": [
+     0,
+     0.25,
+     1,
+     1
+    ],
+    "kinds": [
+     "Bestia"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "bauer-gigante",
+  "by": "John Bauer",
+  "title": "Stormjätten Jordskakaren",
+  "date": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Stormj%C3%A4tten_jordskakaren_by_John_Bauer.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Stormj%C3%A4tten_jordskakaren_by_John_Bauer.jpg",
+  "width": 2019,
+  "uses": [
+   {
+    "to": "monsters/gigante",
+    "kinds": [
+     "Gigante"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "bauer-puerta",
+  "by": "John Bauer",
+  "title": "Troll at the door",
+  "date": "1914",
+  "page": "https://commons.wikimedia.org/wiki/File:Troll_at_the_door_by_John_Bauer_1914.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Troll_at_the_door_by_John_Bauer_1914.jpg",
+  "width": 858,
+  "uses": [
+   {
+    "to": "heroes/enano",
+    "cut": [
+     0.5,
+     0.35,
+     0.95,
+     1
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "kittelsen-niebla",
+  "by": "Theodor Kittelsen",
+  "title": "Ilustración de 1908 (paisaje con niebla)",
+  "date": "1908",
+  "page": "https://commons.wikimedia.org/wiki/File:Theodor_Severin_Kittelsen_(Norwegian,_1857-1914)_Da_Huldra_forsvant_(1908),_watercolor_and_pencil_on_paper.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Theodor_Severin_Kittelsen_%28Norwegian%2C_1857-1914%29_Da_Huldra_forsvant_%281908%29%2C_watercolor_and_pencil_on_paper.jpg",
+  "width": 3543,
+  "uses": [
+   {
+    "to": "adventure/niebla"
+   },
+   {
+    "to": "monsters/niebla",
+    "kinds": [
+     "Fuego fatuo"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "rackham-arbol",
+  "by": "Arthur Rackham",
+  "title": "Ilustración de «Imagina» (árbol viejo bajo la luna)",
+  "date": "1914",
+  "page": "https://commons.wikimedia.org/wiki/File:Imagina-010.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Imagina-010.jpg",
+  "width": 1845,
+  "uses": [
+   {
+    "to": "monsters/arbol",
+    "kinds": [
+     "Planta"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "rackham-princesa",
+  "by": "Arthur Rackham",
+  "title": "Princesse Peau-de-Souris",
+  "date": "1918",
+  "page": "https://commons.wikimedia.org/wiki/File:Princesse_Peau-de-Souris.png",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Princesse_Peau-de-Souris.png",
+  "width": 687,
+  "uses": [
+   {
+    "to": "heroes/picaro",
+    "cut": [
+     0.2,
+     0.2,
+     0.85,
+     0.95
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "rackham-cena",
+  "by": "Arthur Rackham",
+  "title": "The Farmer's Supper",
+  "date": "hacia 1932",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Farmer%27s_Supper_MET_DP804880.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/The_Farmer%27s_Supper_MET_DP804880.jpg",
+  "width": 2765,
+  "uses": [
+   {
+    "to": "adventure/farol",
+    "cut": [
+     0,
+     0.08,
+     1,
+     0.95
+    ]
+   }
+  ],
+  "licence": "CC0"
+ },
+ {
+  "id": "bauer-bosque",
+  "by": "John Bauer",
+  "title": "Through the wild forest",
+  "date": "antes de 1918",
+  "page": "https://commons.wikimedia.org/wiki/File:Through_the_wild_forest.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Through_the_wild_forest.jpg",
+  "width": 897,
+  "uses": [
+   {
+    "to": "heroes/tiefling",
+    "cut": [
+     0.5,
+     0.05,
+     1,
+     1
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "pyle-edward",
+  "by": "Howard Pyle",
+  "title": "Then Sang Sire Edward",
+  "date": "1907",
+  "page": "https://commons.wikimedia.org/wiki/File:Then_Sang_Sire_Edward_by_Howard_Pyle,_for_%27The_Rat-Trap%27.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Then_Sang_Sire_Edward_by_Howard_Pyle%2C_for_%27The_Rat-Trap%27.jpg",
+  "width": 665,
+  "uses": [
+   {
+    "to": "heroes/bardo",
+    "cut": [
+     0.15,
+     0.03,
+     1,
+     0.9
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "bauer-svipdag",
+  "by": "John Bauer",
+  "title": "Svipdag transformado",
+  "date": "1911",
+  "page": "https://commons.wikimedia.org/wiki/File:Svipdag_transformed_-_John_Bauer.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Svipdag_transformed_-_John_Bauer.jpg",
+  "width": 736,
+  "uses": [
+   {
+    "to": "monsters/svipdag",
+    "cut": [
+     0.02,
+     0.02,
+     0.98,
+     0.93
+    ],
+    "kinds": [
+     "Infernal"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "tiepolo-dragon",
+  "by": "Giambattista Tiepolo",
+  "title": "La Inmaculada Concepción (detalle del dragón)",
+  "date": "1767-1768",
+  "page": "https://commons.wikimedia.org/wiki/File:Tiepolo,_Giambattista_-_Die_Unbefleckte_Empf%C3%A4ngnis_-_1767_-_1768_-_Drachen.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Tiepolo%2C_Giambattista_-_Die_Unbefleckte_Empf%C3%A4ngnis_-_1767_-_1768_-_Drachen.jpg",
+  "width": 3000,
+  "uses": [
+   {
+    "to": "heroes/draconido",
+    "cut": [
+     0.3,
+     0,
+     0.95,
+     1
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "pyle-jinete",
+  "by": "Howard Pyle",
+  "title": "Mounted Knight",
+  "date": "1903",
+  "page": "https://commons.wikimedia.org/wiki/File:Arthur-Pyle_Mounted_Knight.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Arthur-Pyle_Mounted_Knight.JPG",
+  "width": 1500,
+  "uses": [
+   {
+    "to": "monsters/jinete",
+    "kinds": [
+     "Humanoide"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "pyle-gawain",
+  "by": "Howard Pyle",
+  "title": "Sir Gawain",
+  "date": "1903",
+  "page": "https://commons.wikimedia.org/wiki/File:Arthur-Pyle_Sir_Gawain.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Arthur-Pyle_Sir_Gawain.JPG",
+  "width": 1500,
+  "uses": [
+   {
+    "to": "monsters/armadura",
+    "cut": [
+     0.25,
+     0.02,
+     0.75,
+     1
+    ],
+    "kinds": [
+     "Autómata"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "pyle-morgana",
+  "by": "Howard Pyle",
+  "title": "Queen Morgana le Fay",
+  "date": "1903",
+  "page": "https://commons.wikimedia.org/wiki/File:Arthur-Pyle_Queen_Morgana_le_Fey.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Arthur-Pyle_Queen_Morgana_le_Fey.JPG",
+  "width": 1334,
+  "uses": [
+   {
+    "to": "heroes/mago"
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "pyle-gawaine",
+  "by": "Howard Pyle",
+  "title": "Sir Gawaine the Son of Lot",
+  "date": "1903",
+  "page": "https://commons.wikimedia.org/wiki/File:Arthur-Pyle_Sir_Gawaine_the_Son_of_Lot,_King_of_Orkney.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Arthur-Pyle_Sir_Gawaine_the_Son_of_Lot%2C_King_of_Orkney.JPG",
+  "width": 1311,
+  "uses": [
+   {
+    "to": "heroes/guerrero"
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "pyle-pellias",
+  "by": "Howard Pyle",
+  "title": "Sir Pellias, the Gentle Knight",
+  "date": "1903",
+  "page": "https://commons.wikimedia.org/wiki/File:Arthur-Pyle_Sir_Pellias,_The_Gentle_Knight.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Arthur-Pyle_Sir_Pellias%2C_The_Gentle_Knight.JPG",
+  "width": 1328,
+  "uses": [
+   {
+    "to": "heroes/paladin"
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "pyle-vivien",
+  "by": "Howard Pyle",
+  "title": "The Enchantress Vivien",
+  "date": "1903",
+  "page": "https://commons.wikimedia.org/wiki/File:Arthur-Pyle_The_Enchantress_Vivien.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Arthur-Pyle_The_Enchantress_Vivien.JPG",
+  "width": 1344,
+  "uses": [
+   {
+    "to": "heroes/hechicero"
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "pyle-dama",
+  "by": "Howard Pyle",
+  "title": "The Lady of ye Lake",
+  "date": "1903",
+  "page": "https://commons.wikimedia.org/wiki/File:Arthur-Pyle_The_Lady_of_ye_Lake.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Arthur-Pyle_The_Lady_of_ye_Lake.JPG",
+  "width": 1282,
+  "uses": [
+   {
+    "to": "heroes/elfo"
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "pyle-uther",
+  "by": "Howard Pyle",
+  "title": "Uther-Pendragon",
+  "date": "1903",
+  "page": "https://commons.wikimedia.org/wiki/File:Arthur-Pyle_Uther-Pendragon.JPG",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Arthur-Pyle_Uther-Pendragon.JPG",
+  "width": 1318,
+  "uses": [
+   {
+    "to": "heroes/humano"
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "rackham-siegfried",
+  "by": "Arthur Rackham",
+  "title": "Siegfried and Mime",
+  "date": "1911",
+  "page": "https://commons.wikimedia.org/wiki/File:Arthur_Rackham_Siegfried_and_Mime.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Arthur_Rackham_Siegfried_and_Mime.jpg",
+  "width": 940,
+  "uses": [
+   {
+    "to": "heroes/barbaro",
+    "cut": [
+     0.25,
+     0,
+     1,
+     0.85
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "rackham-brunilda",
+  "by": "Arthur Rackham",
+  "title": "Brünnhilde slowly and silently leads her horse",
+  "date": "1910",
+  "page": "https://commons.wikimedia.org/wiki/File:Br%C3%BCnnhilde_slowly_and_silently_leads_her_horse_down_the_path_to_the_cave.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Br%C3%BCnnhilde_slowly_and_silently_leads_her_horse_down_the_path_to_the_cave.jpg",
+  "width": 1032,
+  "uses": [
+   {
+    "to": "heroes/semielfo",
+    "cut": [
+     0.2,
+     0.08,
+     0.95,
+     0.95
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "rackham-fuego",
+  "by": "Arthur Rackham",
+  "title": "Siegfried and the Twilight of the Gods, p. 110",
+  "date": "1911",
+  "page": "https://commons.wikimedia.org/wiki/File:Siegfried_and_the_Twilight_of_the_Gods_p_110.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Siegfried_and_the_Twilight_of_the_Gods_p_110.jpg",
+  "width": 1952,
+  "uses": [
+   {
+    "to": "monsters/fuego",
+    "kinds": [
+     "Elemental"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "rackham-ninfas",
+  "by": "Arthur Rackham",
+  "title": "Siegfried and the Twilight of the Gods, p. 162",
+  "date": "1911",
+  "page": "https://commons.wikimedia.org/wiki/File:Siegfried_and_the_Twilight_of_the_Gods_p_162.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Siegfried_and_the_Twilight_of_the_Gods_p_162.jpg",
+  "width": 1974,
+  "uses": [
+   {
+    "to": "heroes/explorador",
+    "cut": [
+     0.58,
+     0.1,
+     1,
+     0.85
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "rackham-fafnir",
+  "by": "Arthur Rackham",
+  "title": "Siegfried kills Fafnir",
+  "date": "1911",
+  "page": "https://commons.wikimedia.org/wiki/File:Siegfried_kills_Fafnir.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Siegfried_kills_Fafnir.jpg",
+  "width": 1280,
+  "uses": [
+   {
+    "to": "monsters/dragon",
+    "kinds": [
+     "Dragón"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "dore-empireo",
+  "by": "Gustave Doré",
+  "title": "Paradiso, canto XXXI",
+  "date": "1871",
+  "page": "https://commons.wikimedia.org/wiki/File:Paradiso_Canto_31_(148200393).jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Paradiso_Canto_31_%28148200393%29.jpg",
+  "width": 3072,
+  "uses": [
+   {
+    "to": "monsters/angeles",
+    "kinds": [
+     "Celestial"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "haeckel-medusas",
+  "by": "Ernst Haeckel y Adolf Giltsch",
+  "title": "Discomedusae (Kunstformen der Natur)",
+  "date": "1904",
+  "page": "https://commons.wikimedia.org/wiki/File:Discomedusae._-_Scheibenquallen_LCCN2014645035.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Discomedusae._-_Scheibenquallen_LCCN2014645035.jpg",
+  "width": 6412,
+  "uses": [
+   {
+    "to": "monsters/medusa",
+    "cut": [
+     0.1,
+     0.33,
+     0.83,
+     0.82
+    ],
+    "kinds": [
+     "Aberración"
+    ]
+   },
+   {
+    "to": "monsters/cieno",
+    "cut": [
+     0.27,
+     0.11,
+     0.68,
+     0.33
+    ],
+    "kinds": [
+     "Cieno"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "bilibin-baba-yaga",
+  "by": "Iván Bilibin",
+  "title": "Baba Yaga",
+  "date": "1900",
+  "page": "https://commons.wikimedia.org/wiki/File:Bilibin._Baba_Yaga.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Bilibin._Baba_Yaga.jpg",
+  "width": 1561,
+  "uses": [
+   {
+    "to": "heroes/brujo",
+    "cut": [
+     0.12,
+     0.1,
+     0.88,
+     0.88
+    ]
+   },
+   {
+    "to": "monsters/baba-yaga",
+    "cut": [
+     0.09,
+     0.08,
+     0.91,
+     0.92
+    ],
+    "kinds": [
+     "Saga cetrina",
+     "Saga de la noche",
+     "Saga de los mares"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "dore-helados",
+  "by": "Gustave Doré",
+  "title": "Inferno (el lago helado)",
+  "date": "1861",
+  "page": "https://commons.wikimedia.org/wiki/File:Dor%C3%A9-inferno_Canto_22_line_19.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Dor%C3%A9-inferno_Canto_22_line_19.jpg",
+  "width": 4820,
+  "uses": [
+   {
+    "to": "adventure/pantano"
+   },
+   {
+    "to": "monsters/ahogados",
+    "kinds": [
+     "Muerto"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "kittelsen-nokken",
+  "by": "Theodor Kittelsen",
+  "title": "Nøkken",
+  "date": "1904",
+  "page": "https://commons.wikimedia.org/wiki/File:N%C3%B8kken_at_Nasjonalgalleriet.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/N%C3%B8kken_at_Nasjonalgalleriet.jpg",
+  "width": 4196,
+  "uses": [
+   {
+    "to": "adventure/noche",
+    "cut": [
+     0.09,
+     0.13,
+     0.92,
+     0.86
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ },
+ {
+  "id": "kittelsen-caballo",
+  "by": "Theodor Kittelsen",
+  "title": "Gutt på hvit hest",
+  "date": "1909",
+  "page": "https://commons.wikimedia.org/wiki/File:Gutt_p%C3%A5_hvit_hest.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Gutt_p%C3%A5_hvit_hest.jpg",
+  "width": 1500,
+  "uses": [
+   {
+    "to": "monsters/caballo",
+    "kinds": [
+     "Caballo de guerra",
+     "Caballo de guerra esqueleto",
+     "Caballo de monta",
+     "Caballo de tiro",
+     "Mula",
+     "Pegaso",
+     "Pesadilla",
+     "Poni",
+     "Unicornio"
+    ]
+   }
+  ],
+  "licence": "Public domain"
+ }
+]

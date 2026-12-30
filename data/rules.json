@@ -1,0 +1,345 @@
+{
+ "conditions": [
+  {
+   "name": "Agarrado",
+   "text": [
+    "Tu velocidad es 0.",
+    "Termina si quien te agarra queda incapacitado, o si algo te aleja de su alcance."
+   ]
+  },
+  {
+   "name": "Apresado",
+   "text": [
+    "Tu velocidad es 0.",
+    "Atacas con desventaja y te atacan con ventaja.",
+    "Desventaja en salvaciones de Destreza."
+   ]
+  },
+  {
+   "name": "Asustado",
+   "text": [
+    "Desventaja en pruebas y ataques mientras veas lo que te asusta.",
+    "No puedes acercarte a ello por voluntad propia."
+   ]
+  },
+  {
+   "name": "Aturdido",
+   "text": [
+    "Estás incapacitado, no te mueves y apenas balbuceas.",
+    "Fallas las salvaciones de Fuerza y Destreza.",
+    "Te atacan con ventaja."
+   ]
+  },
+  {
+   "name": "Cansancio",
+   "text": [
+    "Se acumula por niveles:",
+    "1: desventaja en pruebas de característica.",
+    "2: velocidad a la mitad.",
+    "3: desventaja en ataques y salvaciones.",
+    "4: puntos de golpe máximos a la mitad.",
+    "5: velocidad 0.",
+    "6: muerte.",
+    "Un descanso largo con comida y bebida quita un nivel."
+   ]
+  },
+  {
+   "name": "Cegado",
+   "text": [
+    "No ves: fallas todo lo que dependa de la vista.",
+    "Atacas con desventaja y te atacan con ventaja."
+   ]
+  },
+  {
+   "name": "Derribado",
+   "text": [
+    "Solo puedes arrastrarte. Levantarte cuesta la mitad de tu velocidad.",
+    "Atacas con desventaja.",
+    "Te atacan con ventaja a 1,5 m o menos, y con desventaja desde más lejos."
+   ]
+  },
+  {
+   "name": "Ensordecido",
+   "text": [
+    "No oyes: fallas todo lo que dependa del oído."
+   ]
+  },
+  {
+   "name": "Envenenado",
+   "text": [
+    "Desventaja en ataques y en pruebas de característica."
+   ]
+  },
+  {
+   "name": "Hechizado",
+   "text": [
+    "No puedes atacar a quien te hechizó ni dañarle con magia.",
+    "Tiene ventaja en pruebas sociales contigo."
+   ]
+  },
+  {
+   "name": "Incapacitado",
+   "text": [
+    "No puedes usar acciones ni reacciones."
+   ]
+  },
+  {
+   "name": "Inconsciente",
+   "text": [
+    "Caes, sueltas lo que llevas y no te enteras de nada.",
+    "Fallas las salvaciones de Fuerza y Destreza.",
+    "Te atacan con ventaja, y si te dan desde 1,5 m o menos es crítico."
+   ]
+  },
+  {
+   "name": "Invisible",
+   "text": [
+    "Nadie te ve sin magia o sentidos especiales.",
+    "Atacas con ventaja y te atacan con desventaja."
+   ]
+  },
+  {
+   "name": "Paralizado",
+   "text": [
+    "Estás incapacitado y no te mueves ni hablas.",
+    "Fallas las salvaciones de Fuerza y Destreza.",
+    "Te atacan con ventaja, y si te dan desde 1,5 m o menos es crítico."
+   ]
+  },
+  {
+   "name": "Petrificado",
+   "text": [
+    "Eres piedra: incapacitado, inmóvil y sin enterarte de nada.",
+    "Te atacan con ventaja. Fallas salvaciones de Fuerza y Destreza.",
+    "Resistes todo el daño. Inmune a veneno y enfermedad."
+   ]
+  },
+  {
+   "name": "Concentrado",
+   "text": [
+    "Mantienes un conjuro.",
+    "Si recibes daño, haz una salvación de Constitución: la CD es 10 o la mitad del daño, lo que sea mayor. Si fallas, pierdes el conjuro.",
+    "Se pierde si lanzas otro conjuro de concentración o quedas incapacitado."
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "title": "En tu turno",
+   "icon": "play",
+   "intro": "Puedes moverte y hacer una acción, en el orden que quieras. Algunas clases dan además una acción adicional.",
+   "items": [
+    {
+     "name": "Atacar",
+     "text": [
+      "Tira 1d20 + tu bonificador de ataque. Si igualas o superas la CA del objetivo, aciertas y tiras el daño."
+     ]
+    },
+    {
+     "name": "Lanzar un conjuro",
+     "text": [
+      "La mayoría cuestan una acción. Mira el tiempo de lanzamiento."
+     ]
+    },
+    {
+     "name": "Esquivar",
+     "text": [
+      "Hasta tu próximo turno te atacan con desventaja y tienes ventaja en las salvaciones de Destreza."
+     ]
+    },
+    {
+     "name": "Correr",
+     "text": [
+      "Este turno puedes moverte el doble."
+     ]
+    },
+    {
+     "name": "Destrabarse",
+     "text": [
+      "Tu movimiento no provoca ataques de oportunidad este turno."
+     ]
+    },
+    {
+     "name": "Ayudar",
+     "text": [
+      "Das ventaja a la próxima prueba de un aliado, o a su ataque contra un enemigo a 1,5 m de ti."
+     ]
+    },
+    {
+     "name": "Esconderse",
+     "text": [
+      "Tira Sigilo contra la Percepción pasiva de los enemigos. Necesitas algo que te oculte."
+     ]
+    },
+    {
+     "name": "Preparar",
+     "text": [
+      "Dices qué esperas que pase y qué harás entonces. Si pasa, lo haces con tu reacción."
+     ]
+    },
+    {
+     "name": "Buscar o usar un objeto",
+     "text": [
+      "Gastas la acción en encontrar algo. Usar un objeto es gratis la primera vez en el turno; el segundo cuesta la acción."
+     ]
+    },
+    {
+     "name": "Reacción",
+     "text": [
+      "Una por ronda, también fuera de tu turno. La típica es el ataque de oportunidad, cuando un enemigo sale de tu alcance."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dificultad de una tirada",
+   "icon": "dices",
+   "intro": "El GM elige un número, la dificultad (CD). El jugador tira 1d20 + su modificador, y suma la competencia si la tiene. Si iguala o supera la CD, lo consigue.",
+   "items": [
+    {
+     "name": "Muy fácil: CD 5",
+     "text": []
+    },
+    {
+     "name": "Fácil: CD 10",
+     "text": []
+    },
+    {
+     "name": "Media: CD 15",
+     "text": [
+      "Ante la duda, usa esta."
+     ]
+    },
+    {
+     "name": "Difícil: CD 20",
+     "text": []
+    },
+    {
+     "name": "Muy difícil: CD 25",
+     "text": []
+    },
+    {
+     "name": "Casi imposible: CD 30",
+     "text": []
+    },
+    {
+     "name": "Ventaja y desventaja",
+     "text": [
+      "Tira dos d20 y quédate con el mayor (ventaja) o el menor (desventaja). No se acumulan, y una anula a la otra."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atacar y defenderse",
+   "icon": "swords",
+   "intro": "",
+   "items": [
+    {
+     "name": "20 natural",
+     "text": [
+      "Acierta siempre y es crítico: tira el doble de dados de daño."
+     ]
+    },
+    {
+     "name": "1 natural",
+     "text": [
+      "El ataque falla siempre, sumes lo que sumes."
+     ]
+    },
+    {
+     "name": "Cobertura media",
+     "text": [
+      "+2 a la CA y a salvaciones de Destreza."
+     ]
+    },
+    {
+     "name": "Cobertura de tres cuartos",
+     "text": [
+      "+5 a la CA y a salvaciones de Destreza."
+     ]
+    },
+    {
+     "name": "Cobertura total",
+     "text": [
+      "No se le puede atacar directamente."
+     ]
+    },
+    {
+     "name": "Atacar de lejos con un enemigo al lado",
+     "text": [
+      "Desventaja si hay un enemigo a 1,5 m de ti."
+     ]
+    },
+    {
+     "name": "Agarrar o empujar",
+     "text": [
+      "Sustituye un ataque. Tu Atletismo contra su Atletismo o Acrobacias."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Caer a 0 puntos de golpe",
+   "icon": "heart",
+   "intro": "Quedas inconsciente. Al empezar tu turno tiras 1d20 sin sumar nada.",
+   "items": [
+    {
+     "name": "10 o más",
+     "text": [
+      "Un éxito. Con tres, te estabilizas."
+     ]
+    },
+    {
+     "name": "9 o menos",
+     "text": [
+      "Un fallo. Con tres, mueres."
+     ]
+    },
+    {
+     "name": "20 natural",
+     "text": [
+      "Recuperas 1 punto de golpe."
+     ]
+    },
+    {
+     "name": "1 natural",
+     "text": [
+      "Cuenta como dos fallos."
+     ]
+    },
+    {
+     "name": "Te hieren mientras estás a 0",
+     "text": [
+      "Un fallo; dos si es crítico."
+     ]
+    },
+    {
+     "name": "Que te ayuden",
+     "text": [
+      "Cualquier curación te levanta. Sin magia, Medicina CD 10 te estabiliza."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Descansar",
+   "icon": "moon",
+   "intro": "",
+   "items": [
+    {
+     "name": "Descanso corto",
+     "text": [
+      "1 hora. Puedes gastar Dados de Golpe: cada uno cura su resultado + Constitución."
+     ]
+    },
+    {
+     "name": "Descanso largo",
+     "text": [
+      "8 horas, una vez al día. Recuperas todos los puntos de golpe, los espacios de conjuro y la mitad de tus Dados de Golpe."
+     ]
+    }
+   ]
+  }
+ ]
+}

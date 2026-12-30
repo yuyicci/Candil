@@ -1,0 +1,39 @@
+{
+ "name": "Candil",
+ "tagline": "Tus personajes, tus dados y la aventura, en un solo sitio. Compatible con 5E.",
+ "search_word": "¿Candil?",
+ "file_name": "candil",
+ "copy_name": "Candil",
+ "is_metric": true,
+ "first_campaign": "vadogris",
+ "first_campaign_name": "Vadogrís",
+ "loading": "Preparando la mesa…",
+ "pictures": "O una ilustración",
+ "scene_note": "",
+ "open_maps": [
+  "vadogris"
+ ],
+ "plain_picture": "portada",
+ "credits": [
+  [
+   "Reglas",
+   "Esta obra incluye materiales extraídos del Documento de referencia del sistema 5.1 (\"SRD 5.1\") de Wizards of the Coast LLC, que está disponible en https://dnd.wizards.com/es/resources/systems-reference-document. El SRD 5.1 tiene la licencia Creative Commons Atribución/Reconocimiento 4.0 Licencia Pública Internacional, que está disponible en https://creativecommons.org/licenses/by/4.0/legalcode.es.\n\nLos textos se han reordenado y adaptado para esta app. Candil es compatible con quinta edición."
+  ],
+  [
+   "Ilustraciones",
+   "Obras de dominio público, recortadas para la app:\nArthur Rackham, «Brünnhilde slowly and silently leads her horse» (1910);\nArthur Rackham, «Siegfried and Mime» (1911);\nArthur Rackham, «Siegfried and the Twilight of the Gods, p. 110» (1911);\nArthur Rackham, «Siegfried and the Twilight of the Gods, p. 162» (1911);\nArthur Rackham, «Siegfried kills Fafnir» (1911);\nArthur Rackham, «Ilustración de «Imagina» (árbol viejo bajo la luna)» (1914);\nArthur Rackham, «Princesse Peau-de-Souris» (1918);\nArthur Rackham, «The Farmer's Supper» (hacia 1932);\nErnst Haeckel y Adolf Giltsch, «Discomedusae (Kunstformen der Natur)» (1904);\nGiambattista Tiepolo, «La Inmaculada Concepción (detalle del dragón)» (1767-1768);\nGustave Doré, «Inferno (el lago helado)» (1861);\nGustave Doré, «Paradiso, canto XXXI» (1871);\nHoward Pyle, «Mounted Knight» (1903);\nHoward Pyle, «Queen Morgana le Fay» (1903);\nHoward Pyle, «Sir Gawain» (1903);\nHoward Pyle, «Sir Gawaine the Son of Lot» (1903);\nHoward Pyle, «Sir Pellias, the Gentle Knight» (1903);\nHoward Pyle, «The Enchantress Vivien» (1903);\nHoward Pyle, «The Lady of ye Lake» (1903);\nHoward Pyle, «Uther-Pendragon» (1903);\nHoward Pyle, «Then Sang Sire Edward» (1907);\nIván Bilibin, «Baba Yaga» (1900);\nJohn Bauer, «Då och då tog tomten tag i tyglarna»;\nJohn Bauer, «Lena och riddaren dansa»;\nJohn Bauer, «Men hur kommer man in i berget?»;\nJohn Bauer, «Nils offer»;\nJohn Bauer, «Stormjätten Jordskakaren»;\nJohn Bauer, «Matts» (1903);\nJohn Bauer, «Ett gammalt bergtroll» (1904);\nJohn Bauer, «Nils Holgersson, tomo 1» (1906);\nJohn Bauer, «Ilustración de 1911 (guerrero y serpiente)» (1911);\nJohn Bauer, «Svipdag transformado» (1911);\nJohn Bauer, «Julbocken» (1912);\nJohn Bauer, «Stackars lilla Basse!» (1912);\nJohn Bauer, «Broder Martin» (1913);\nJohn Bauer, «Troll at the door» (1914);\nJohn Bauer, «En riddare red fram» (1915);\nJohn Bauer, «Through the wild forest» (antes de 1918);\nTheodor Kittelsen, «Nøkken» (1904);\nTheodor Kittelsen, «Ilustración de 1908 (paisaje con niebla)» (1908);\nTheodor Kittelsen, «Gutt på hvit hest» (1909)."
+  ],
+  [
+   "Aventura, mapas y consejos",
+   "Originales de Candil, con licencia Creative Commons Atribución 4.0."
+  ],
+  [
+   "Letra e iconos",
+   "Alegreya y Alegreya Sans, de Juan Pablo del Peral (Huerta Tipográfica), con licencia SIL Open Font License 1.1. Iconos de Lucide, con licencia ISC."
+  ],
+  [
+   "Motor",
+   "Hecho con Godot Engine, con licencia MIT. Copyright © 2014 en adelante, colaboradores de Godot Engine; © 2007-2014, Juan Linietsky y Ariel Manzur. godotengine.org/license"
+  ]
+ ]
+}

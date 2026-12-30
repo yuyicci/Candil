@@ -1,0 +1,1652 @@
+{
+ "classes": [
+  {
+   "id": "barbaro",
+   "name": "Bárbaro",
+   "die": 12,
+   "saves": [
+    "fue",
+    "con"
+   ],
+   "priority": [
+    "fue",
+    "con",
+    "des",
+    "sab",
+    "car",
+    "int"
+   ],
+   "skills": [
+    "Atletismo",
+    "Percepción"
+   ],
+   "description": "Furia y resistencia. Golpea fuerte y aguanta más que nadie.",
+   "caster": "",
+   "casting": "",
+   "face": [
+    0.72,
+    0.27,
+    0.5
+   ],
+   "skill_count": 2,
+   "skill_options": [
+    "Atletismo",
+    "Intimidación",
+    "Naturaleza",
+    "Percepción",
+    "Supervivencia",
+    "Trato con animales"
+   ],
+   "armours": [
+    "ligera",
+    "media",
+    "escudo"
+   ],
+   "weapons": [
+    "sencilla",
+    "marcial"
+   ],
+   "improvements": [
+    4,
+    8,
+    12,
+    16,
+    19
+   ],
+   "cantrips": [],
+   "known": [],
+   "prepared": "",
+   "counters": [
+    {
+     "name": "Furia",
+     "amount": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      99
+     ],
+     "rest": "long"
+    }
+   ],
+   "kit": [
+    [
+     "Hacha a dos manos",
+     "Espadón",
+     "Martillo de guerra+Escudo"
+    ],
+    [
+     "Hacha de mano*2",
+     "Lanza"
+    ],
+    [
+     "Paquete de explorador+Jabalina*4"
+    ]
+   ]
+  },
+  {
+   "id": "bardo",
+   "name": "Bardo",
+   "die": 8,
+   "saves": [
+    "des",
+    "car"
+   ],
+   "priority": [
+    "car",
+    "des",
+    "con",
+    "sab",
+    "int",
+    "fue"
+   ],
+   "skills": [
+    "Persuasión",
+    "Interpretación",
+    "Engaño"
+   ],
+   "description": "Música y magia. Ayuda a los demás y habla por el grupo.",
+   "caster": "full",
+   "casting": "car",
+   "face": [
+    0.62,
+    0.17,
+    0.5
+   ],
+   "skill_count": 3,
+   "skill_options": [],
+   "armours": [
+    "ligera"
+   ],
+   "weapons": [
+    "sencilla",
+    "Ballesta de mano",
+    "Espada corta",
+    "Espada larga",
+    "Estoque"
+   ],
+   "improvements": [
+    4,
+    8,
+    12,
+    16,
+    19
+   ],
+   "cantrips": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "known": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    15,
+    16,
+    18,
+    19,
+    19,
+    20,
+    22,
+    22,
+    22
+   ],
+   "prepared": "",
+   "counters": [
+    {
+     "name": "Inspiración bárdica",
+     "amount": "car",
+     "rest": "long 5:short"
+    }
+   ],
+   "kit": [
+    [
+     "Estoque",
+     "Espada larga",
+     "Bastón"
+    ],
+    [
+     "Paquete de diplomático",
+     "Paquete de artista"
+    ],
+    [
+     "Laúd",
+     "Flauta",
+     "Lira"
+    ],
+    [
+     "Cuero+Daga"
+    ]
+   ]
+  },
+  {
+   "id": "brujo",
+   "name": "Brujo",
+   "die": 8,
+   "saves": [
+    "sab",
+    "car"
+   ],
+   "priority": [
+    "car",
+    "con",
+    "des",
+    "sab",
+    "int",
+    "fue"
+   ],
+   "skills": [
+    "Arcanos",
+    "Engaño"
+   ],
+   "description": "Un pacto con algo poderoso. Pocos conjuros, muy fuertes.",
+   "caster": "pact",
+   "casting": "car",
+   "face": [
+    0.42,
+    0.24,
+    0.6
+   ],
+   "skill_count": 2,
+   "skill_options": [
+    "Arcanos",
+    "Engaño",
+    "Historia",
+    "Intimidación",
+    "Investigación",
+    "Naturaleza",
+    "Religión"
+   ],
+   "armours": [
+    "ligera"
+   ],
+   "weapons": [
+    "sencilla"
+   ],
+   "improvements": [
+    4,
+    8,
+    12,
+    16,
+    19
+   ],
+   "cantrips": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "known": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    10,
+    11,
+    11,
+    12,
+    12,
+    13,
+    13,
+    14,
+    14,
+    15,
+    15
+   ],
+   "prepared": "",
+   "counters": [],
+   "kit": [
+    [
+     "Ballesta ligera+Virotes de ballesta (20)",
+     "Bastón"
+    ],
+    [
+     "Saquito de componentes",
+     "Canalizador arcano: orbe"
+    ],
+    [
+     "Paquete de erudito",
+     "Paquete de explorador de mazmorras"
+    ],
+    [
+     "Cuero+Daga*2"
+    ]
+   ]
+  },
+  {
+   "id": "clerigo",
+   "name": "Clérigo",
+   "die": 8,
+   "saves": [
+    "sab",
+    "car"
+   ],
+   "priority": [
+    "sab",
+    "con",
+    "fue",
+    "car",
+    "des",
+    "int"
+   ],
+   "skills": [
+    "Medicina",
+    "Religión"
+   ],
+   "description": "Poder divino. Cura, protege y también combate.",
+   "caster": "full",
+   "casting": "sab",
+   "face": [
+    0.38,
+    0.36,
+    0.55
+   ],
+   "skill_count": 2,
+   "skill_options": [
+    "Historia",
+    "Medicina",
+    "Perspicacia",
+    "Persuasión",
+    "Religión"
+   ],
+   "armours": [
+    "ligera",
+    "media",
+    "escudo"
+   ],
+   "weapons": [
+    "sencilla"
+   ],
+   "improvements": [
+    4,
+    8,
+    12,
+    16,
+    19
+   ],
+   "cantrips": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "known": [],
+   "prepared": "sab",
+   "counters": [
+    {
+     "name": "Canalizar divinidad",
+     "amount": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3
+     ],
+     "rest": "short"
+    }
+   ],
+   "kit": [
+    [
+     "Maza",
+     "Martillo de guerra"
+    ],
+    [
+     "Cota de escamas",
+     "Cuero"
+    ],
+    [
+     "Ballesta ligera+Virotes de ballesta (20)",
+     "Lanza"
+    ],
+    [
+     "Paquete de sacerdote",
+     "Paquete de explorador"
+    ],
+    [
+     "Escudo+Símbolo sagrado: amuleto"
+    ]
+   ]
+  },
+  {
+   "id": "druida",
+   "name": "Druida",
+   "die": 8,
+   "saves": [
+    "int",
+    "sab"
+   ],
+   "priority": [
+    "sab",
+    "con",
+    "des",
+    "int",
+    "car",
+    "fue"
+   ],
+   "skills": [
+    "Naturaleza",
+    "Percepción"
+   ],
+   "description": "Magia de la naturaleza. Se transforma en animales.",
+   "caster": "full",
+   "casting": "sab",
+   "face": [
+    0.5,
+    0.55,
+    0.65
+   ],
+   "skill_count": 2,
+   "skill_options": [
+    "Arcanos",
+    "Medicina",
+    "Naturaleza",
+    "Percepción",
+    "Perspicacia",
+    "Religión",
+    "Supervivencia",
+    "Trato con animales"
+   ],
+   "armours": [
+    "ligera",
+    "media",
+    "escudo"
+   ],
+   "weapons": [
+    "Garrote",
+    "Daga",
+    "Dardo",
+    "Jabalina",
+    "Maza",
+    "Bastón",
+    "Cimitarra",
+    "Hoz",
+    "Honda",
+    "Lanza"
+   ],
+   "improvements": [
+    4,
+    8,
+    12,
+    16,
+    19
+   ],
+   "cantrips": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "known": [],
+   "prepared": "sab",
+   "counters": [
+    {
+     "name": "Forma salvaje",
+     "amount": [
+      0,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      99
+     ],
+     "rest": "short"
+    }
+   ],
+   "kit": [
+    [
+     "Escudo",
+     "Lanza"
+    ],
+    [
+     "Cimitarra",
+     "Maza"
+    ],
+    [
+     "Cuero+Paquete de explorador+Canalizador druídico: bastón de madera"
+    ]
+   ]
+  },
+  {
+   "id": "explorador",
+   "name": "Explorador",
+   "die": 10,
+   "saves": [
+    "fue",
+    "des"
+   ],
+   "priority": [
+    "des",
+    "sab",
+    "con",
+    "fue",
+    "int",
+    "car"
+   ],
+   "skills": [
+    "Supervivencia",
+    "Sigilo",
+    "Percepción"
+   ],
+   "description": "Rastrea, caza y dispara desde lejos.",
+   "caster": "half",
+   "casting": "sab",
+   "face": [
+    0.5,
+    0.16,
+    0.95
+   ],
+   "skill_count": 3,
+   "skill_options": [
+    "Atletismo",
+    "Investigación",
+    "Naturaleza",
+    "Percepción",
+    "Perspicacia",
+    "Sigilo",
+    "Supervivencia",
+    "Trato con animales"
+   ],
+   "armours": [
+    "ligera",
+    "media",
+    "escudo"
+   ],
+   "weapons": [
+    "sencilla",
+    "marcial"
+   ],
+   "improvements": [
+    4,
+    8,
+    12,
+    16,
+    19
+   ],
+   "cantrips": [],
+   "known": [
+    0,
+    2,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    6,
+    6,
+    7,
+    7,
+    8,
+    8,
+    9,
+    9,
+    10,
+    10,
+    11,
+    11
+   ],
+   "prepared": "",
+   "counters": [],
+   "kit": [
+    [
+     "Cuero",
+     "Cota de escamas"
+    ],
+    [
+     "Espada corta*2",
+     "Hacha de mano*2"
+    ],
+    [
+     "Paquete de explorador",
+     "Paquete de explorador de mazmorras"
+    ],
+    [
+     "Arco largo+Aljaba+Flechas (20)"
+    ]
+   ]
+  },
+  {
+   "id": "guerrero",
+   "name": "Guerrero",
+   "die": 10,
+   "saves": [
+    "fue",
+    "con"
+   ],
+   "priority": [
+    "fue",
+    "con",
+    "des",
+    "sab",
+    "car",
+    "int"
+   ],
+   "skills": [
+    "Atletismo",
+    "Intimidación"
+   ],
+   "description": "Maestro de armas y armaduras. Bueno para empezar.",
+   "caster": "",
+   "casting": "",
+   "face": [
+    0.47,
+    0.21,
+    0.5
+   ],
+   "skill_count": 2,
+   "skill_options": [
+    "Acrobacias",
+    "Atletismo",
+    "Historia",
+    "Intimidación",
+    "Percepción",
+    "Perspicacia",
+    "Supervivencia",
+    "Trato con animales"
+   ],
+   "armours": [
+    "ligera",
+    "media",
+    "pesada",
+    "escudo"
+   ],
+   "weapons": [
+    "sencilla",
+    "marcial"
+   ],
+   "improvements": [
+    4,
+    6,
+    8,
+    12,
+    14,
+    16,
+    19
+   ],
+   "cantrips": [],
+   "known": [],
+   "prepared": "",
+   "counters": [
+    {
+     "name": "Tomar aliento",
+     "amount": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "rest": "short"
+    },
+    {
+     "name": "Acción súbita",
+     "amount": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2
+     ],
+     "rest": "short"
+    },
+    {
+     "name": "Indómito",
+     "amount": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3
+     ],
+     "rest": "long"
+    }
+   ],
+   "kit": [
+    [
+     "Cota de malla",
+     "Cuero+Arco largo+Flechas (20)"
+    ],
+    [
+     "Espada larga+Escudo",
+     "Espadón",
+     "Cimitarra*2"
+    ],
+    [
+     "Ballesta ligera+Virotes de ballesta (20)",
+     "Hacha de mano*2"
+    ],
+    [
+     "Paquete de explorador de mazmorras",
+     "Paquete de explorador"
+    ]
+   ]
+  },
+  {
+   "id": "hechicero",
+   "name": "Hechicero",
+   "die": 6,
+   "saves": [
+    "con",
+    "car"
+   ],
+   "priority": [
+    "car",
+    "con",
+    "des",
+    "sab",
+    "int",
+    "fue"
+   ],
+   "skills": [
+    "Arcanos",
+    "Persuasión"
+   ],
+   "description": "La magia va en su sangre, y sabe moldearla.",
+   "caster": "full",
+   "casting": "car",
+   "face": [
+    0.53,
+    0.21,
+    0.5
+   ],
+   "skill_count": 2,
+   "skill_options": [
+    "Arcanos",
+    "Engaño",
+    "Intimidación",
+    "Perspicacia",
+    "Persuasión",
+    "Religión"
+   ],
+   "armours": [],
+   "weapons": [
+    "Daga",
+    "Dardo",
+    "Honda",
+    "Bastón",
+    "Ballesta ligera"
+   ],
+   "improvements": [
+    4,
+    8,
+    12,
+    16,
+    19
+   ],
+   "cantrips": [
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "known": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    12,
+    13,
+    13,
+    14,
+    14,
+    15,
+    15,
+    15,
+    15
+   ],
+   "prepared": "",
+   "counters": [
+    {
+     "name": "Puntos de hechicería",
+     "amount": "level 2",
+     "rest": "long"
+    }
+   ],
+   "kit": [
+    [
+     "Ballesta ligera+Virotes de ballesta (20)",
+     "Bastón"
+    ],
+    [
+     "Saquito de componentes",
+     "Canalizador arcano: cristal"
+    ],
+    [
+     "Paquete de explorador de mazmorras",
+     "Paquete de explorador"
+    ],
+    [
+     "Daga*2"
+    ]
+   ]
+  },
+  {
+   "id": "mago",
+   "name": "Mago",
+   "die": 6,
+   "saves": [
+    "int",
+    "sab"
+   ],
+   "priority": [
+    "int",
+    "con",
+    "des",
+    "sab",
+    "car",
+    "fue"
+   ],
+   "skills": [
+    "Arcanos",
+    "Investigación"
+   ],
+   "description": "Aprende magia estudiando. El que más conjuros conoce.",
+   "caster": "full",
+   "casting": "int",
+   "face": [
+    0.53,
+    0.2,
+    0.5
+   ],
+   "skill_count": 2,
+   "skill_options": [
+    "Arcanos",
+    "Historia",
+    "Investigación",
+    "Medicina",
+    "Perspicacia",
+    "Religión"
+   ],
+   "armours": [],
+   "weapons": [
+    "Daga",
+    "Dardo",
+    "Honda",
+    "Bastón",
+    "Ballesta ligera"
+   ],
+   "improvements": [
+    4,
+    8,
+    12,
+    16,
+    19
+   ],
+   "cantrips": [
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "known": [
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34,
+    36,
+    38,
+    40,
+    42,
+    44
+   ],
+   "prepared": "int",
+   "counters": [
+    {
+     "name": "Recuperación arcana",
+     "amount": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "rest": "long"
+    }
+   ],
+   "kit": [
+    [
+     "Bastón",
+     "Daga"
+    ],
+    [
+     "Saquito de componentes",
+     "Canalizador arcano: varita"
+    ],
+    [
+     "Paquete de erudito",
+     "Paquete de explorador"
+    ],
+    [
+     "Libro de conjuros"
+    ]
+   ]
+  },
+  {
+   "id": "monje",
+   "name": "Monje",
+   "die": 8,
+   "saves": [
+    "fue",
+    "des"
+   ],
+   "priority": [
+    "des",
+    "sab",
+    "con",
+    "fue",
+    "int",
+    "car"
+   ],
+   "skills": [
+    "Acrobacias",
+    "Sigilo"
+   ],
+   "description": "Rápido, sin armadura y con muchos golpes.",
+   "caster": "",
+   "casting": "",
+   "face": [
+    0.62,
+    0.2,
+    0.65
+   ],
+   "skill_count": 2,
+   "skill_options": [
+    "Acrobacias",
+    "Atletismo",
+    "Historia",
+    "Perspicacia",
+    "Religión",
+    "Sigilo"
+   ],
+   "armours": [],
+   "weapons": [
+    "sencilla",
+    "Espada corta"
+   ],
+   "improvements": [
+    4,
+    8,
+    12,
+    16,
+    19
+   ],
+   "cantrips": [],
+   "known": [],
+   "prepared": "",
+   "counters": [
+    {
+     "name": "Ki",
+     "amount": "level 2",
+     "rest": "short"
+    }
+   ],
+   "kit": [
+    [
+     "Espada corta",
+     "Bastón"
+    ],
+    [
+     "Paquete de explorador de mazmorras",
+     "Paquete de explorador"
+    ],
+    [
+     "Dardo*10"
+    ]
+   ]
+  },
+  {
+   "id": "paladin",
+   "name": "Paladín",
+   "die": 10,
+   "saves": [
+    "sab",
+    "car"
+   ],
+   "priority": [
+    "fue",
+    "car",
+    "con",
+    "sab",
+    "des",
+    "int"
+   ],
+   "skills": [
+    "Persuasión",
+    "Religión"
+   ],
+   "description": "Guerrero con un juramento. Protege, cura y castiga.",
+   "caster": "half",
+   "casting": "car",
+   "face": [
+    0.42,
+    0.2,
+    0.5
+   ],
+   "skill_count": 2,
+   "skill_options": [
+    "Atletismo",
+    "Intimidación",
+    "Medicina",
+    "Perspicacia",
+    "Persuasión",
+    "Religión"
+   ],
+   "armours": [
+    "ligera",
+    "media",
+    "pesada",
+    "escudo"
+   ],
+   "weapons": [
+    "sencilla",
+    "marcial"
+   ],
+   "improvements": [
+    4,
+    8,
+    12,
+    16,
+    19
+   ],
+   "cantrips": [],
+   "known": [],
+   "prepared": "car",
+   "counters": [
+    {
+     "name": "Sentidos divinos",
+     "amount": "car+1",
+     "rest": "long"
+    },
+    {
+     "name": "Imponer las manos (puntos)",
+     "amount": "level*5",
+     "rest": "long"
+    },
+    {
+     "name": "Canalizar divinidad",
+     "amount": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "rest": "short"
+    }
+   ],
+   "kit": [
+    [
+     "Espada larga+Escudo",
+     "Espadón",
+     "Martillo de guerra+Escudo"
+    ],
+    [
+     "Jabalina*5",
+     "Maza"
+    ],
+    [
+     "Paquete de sacerdote",
+     "Paquete de explorador"
+    ],
+    [
+     "Cota de malla+Símbolo sagrado: emblema"
+    ]
+   ]
+  },
+  {
+   "id": "picaro",
+   "name": "Pícaro",
+   "die": 8,
+   "saves": [
+    "des",
+    "int"
+   ],
+   "priority": [
+    "des",
+    "int",
+    "con",
+    "sab",
+    "car",
+    "fue"
+   ],
+   "skills": [
+    "Sigilo",
+    "Juego de manos",
+    "Acrobacias",
+    "Investigación"
+   ],
+   "description": "Sigilo, trampas y un ataque furtivo muy dañino.",
+   "caster": "",
+   "casting": "",
+   "face": [
+    0.57,
+    0.2,
+    0.5
+   ],
+   "skill_count": 4,
+   "skill_options": [
+    "Acrobacias",
+    "Atletismo",
+    "Engaño",
+    "Interpretación",
+    "Intimidación",
+    "Investigación",
+    "Juego de manos",
+    "Percepción",
+    "Perspicacia",
+    "Persuasión",
+    "Sigilo"
+   ],
+   "armours": [
+    "ligera"
+   ],
+   "weapons": [
+    "sencilla",
+    "Ballesta de mano",
+    "Espada corta",
+    "Espada larga",
+    "Estoque"
+   ],
+   "improvements": [
+    4,
+    8,
+    10,
+    12,
+    16,
+    19
+   ],
+   "cantrips": [],
+   "known": [],
+   "prepared": "",
+   "counters": [],
+   "kit": [
+    [
+     "Estoque",
+     "Espada corta"
+    ],
+    [
+     "Arco corto+Aljaba+Flechas (20)",
+     "Espada corta"
+    ],
+    [
+     "Paquete de ladrón",
+     "Paquete de explorador",
+     "Paquete de explorador de mazmorras"
+    ],
+    [
+     "Cuero+Daga*2+Herramientas de ladrón"
+    ]
+   ]
+  }
+ ],
+ "races": [
+  {
+   "id": "humano",
+   "name": "Humano",
+   "speed": 30,
+   "bonus": {
+    "fue": 1,
+    "des": 1,
+    "con": 1,
+    "int": 1,
+    "sab": 1,
+    "car": 1
+   },
+   "skills": [],
+   "extra_skills": 0,
+   "weapons": [],
+   "description": "Versátil: mejora en todo."
+  },
+  {
+   "id": "elfo",
+   "name": "Elfo",
+   "speed": 30,
+   "bonus": {
+    "des": 2
+   },
+   "skills": [
+    "Percepción"
+   ],
+   "extra_skills": 0,
+   "weapons": [],
+   "description": "Ágil, longevo y afín a la magia."
+  },
+  {
+   "id": "enano",
+   "name": "Enano",
+   "speed": 25,
+   "bonus": {
+    "con": 2
+   },
+   "skills": [],
+   "extra_skills": 0,
+   "weapons": [
+    "Hacha de guerra",
+    "Hacha de mano",
+    "Martillo ligero",
+    "Martillo de guerra"
+   ],
+   "description": "Duro como la roca."
+  },
+  {
+   "id": "mediano",
+   "name": "Mediano",
+   "speed": 25,
+   "bonus": {
+    "des": 2
+   },
+   "skills": [],
+   "extra_skills": 0,
+   "weapons": [],
+   "description": "Pequeño, valiente y con suerte."
+  },
+  {
+   "id": "draconido",
+   "name": "Dracónido",
+   "speed": 30,
+   "bonus": {
+    "fue": 2,
+    "car": 1
+   },
+   "skills": [],
+   "extra_skills": 0,
+   "weapons": [],
+   "description": "Sangre de dragón y aliento mortal."
+  },
+  {
+   "id": "gnomo",
+   "name": "Gnomo",
+   "speed": 25,
+   "bonus": {
+    "int": 2
+   },
+   "skills": [],
+   "extra_skills": 0,
+   "weapons": [],
+   "description": "Curioso e ingenioso."
+  },
+  {
+   "id": "semielfo",
+   "name": "Semielfo",
+   "speed": 30,
+   "bonus": {
+    "car": 2,
+    "des": 1,
+    "con": 1
+   },
+   "skills": [],
+   "extra_skills": 2,
+   "weapons": [],
+   "description": "Encanto humano, gracia élfica."
+  },
+  {
+   "id": "semiorco",
+   "name": "Semiorco",
+   "speed": 30,
+   "bonus": {
+    "fue": 2,
+    "con": 1
+   },
+   "skills": [
+    "Intimidación"
+   ],
+   "extra_skills": 0,
+   "weapons": [],
+   "description": "Fuerte y difícil de matar."
+  },
+  {
+   "id": "tiefling",
+   "name": "Tiefling",
+   "speed": 30,
+   "bonus": {
+    "car": 2,
+    "int": 1
+   },
+   "skills": [],
+   "extra_skills": 0,
+   "weapons": [],
+   "description": "Herencia infernal y magia."
+  }
+ ],
+ "multiclass": {
+  "barbaro": [
+   "fue"
+  ],
+  "bardo": [
+   "car"
+  ],
+  "brujo": [
+   "car"
+  ],
+  "clerigo": [
+   "sab"
+  ],
+  "druida": [
+   "sab"
+  ],
+  "explorador": [
+   "des",
+   "sab"
+  ],
+  "guerrero": [
+   "fue|des"
+  ],
+  "hechicero": [
+   "car"
+  ],
+  "mago": [
+   "int"
+  ],
+  "monje": [
+   "des",
+   "sab"
+  ],
+  "paladin": [
+   "fue",
+   "car"
+  ],
+  "picaro": [
+   "des"
+  ]
+ },
+ "styles": [
+  [
+   "Combate con armas a dos manos",
+   "Con un arma a dos manos, repite los 1 y 2 en los dados de daño.",
+   "guerrero,paladin"
+  ],
+  [
+   "Combate con dos armas",
+   "Sumas tu modificador al daño del segundo ataque.",
+   "guerrero,explorador"
+  ],
+  [
+   "Defensa",
+   "+1 a la CA mientras lleves armadura.",
+   "guerrero,paladin,explorador"
+  ],
+  [
+   "Duelo",
+   "+2 al daño con un arma en una mano y nada en la otra (el escudo vale).",
+   "guerrero,paladin,explorador"
+  ],
+  [
+   "Protección",
+   "Con escudo, usa tu reacción para dar desventaja a un ataque contra un aliado a 1,5 m.",
+   "guerrero,paladin"
+  ],
+  [
+   "Tiro con arco",
+   "+2 a impactar con armas a distancia.",
+   "guerrero,explorador"
+  ]
+ ],
+ "pacts": [
+  [
+   "Pacto de la cadena",
+   "Aprendes Encontrar familiar y puede ser un diablillo, un pseudodragón, un quasit o un duendecillo."
+  ],
+  [
+   "Pacto del filo",
+   "Creas un arma mágica en tu mano con una acción."
+  ],
+  [
+   "Pacto del grimorio",
+   "Un libro con tres trucos de cualquier clase."
+  ]
+ ],
+ "third": {
+  "cantrips": [
+   0,
+   0,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "known": [
+   0,
+   0,
+   3,
+   4,
+   4,
+   4,
+   5,
+   6,
+   6,
+   7,
+   8,
+   8,
+   9,
+   10,
+   10,
+   11,
+   11,
+   11,
+   12,
+   13
+  ],
+  "subs": []
+ }
+}

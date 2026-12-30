@@ -1,0 +1,476 @@
+{
+ "title": "El candil de Vadogrís",
+ "places": [
+  {
+   "id": "antes",
+   "title": "Antes de empezar",
+   "map": "",
+   "scenes": [
+    {
+     "title": "La historia en un minuto",
+     "page": 0,
+     "body": [
+      [
+       "p",
+       "Vadogrís es un pueblo de barqueros junto a un pantano, el Cenagal. Desde hace doscientos años, una torre mantiene encendido el Candil, una llama que no se apaga y que hace que los ahogados del pantano sigan dormidos."
+      ],
+      [
+       "p",
+       "Hace nueve noches el Candil se apagó. La farera, Ansa Miravilla, no ha vuelto a bajar de la torre. Desde entonces, cuando oscurece, los ahogados caminan hacia las luces del pueblo."
+      ],
+      [
+       "h",
+       "Lo que nadie sabe"
+      ],
+      [
+       "p",
+       "Apagó la llama Teobal, el hermano que cuida la capilla. Su hija Nela se ahogó en el Cenagal en primavera. Una voz le prometió desde el agua que, si el Candil seguía apagado hasta la luna nueva, ella volvería. Teobal no quiere hacer daño al pueblo. Se ha convencido de que nadie morirá."
+      ],
+      [
+       "p",
+       "Los goblins del molino hundido también tienen miedo de los ahogados. Por eso asaltan los carros: buscan aceite para sus lámparas."
+      ],
+      [
+       "h",
+       "Cómo se juega"
+      ],
+      [
+       "p",
+       "Son cuatro lugares y entre tres y cinco tardes. El grupo empieza a nivel 1 y termina a nivel 3. Está pensada para cuatro personajes; en cada pelea se dice qué quitar si sois menos."
+      ]
+     ]
+    },
+    {
+     "title": "Por qué están juntos",
+     "page": 0,
+     "body": [
+      [
+       "p",
+       "Odila Barranco, comerciante de aceite, paga 10 po a cada uno por llevar su carro a Vadogrís. El camino se hace en un día. La mitad se cobra al salir y la otra mitad al llegar."
+      ],
+      [
+       "p",
+       "Pide a cada jugador que conteste a una de estas preguntas. Con eso ya tendrán un motivo para quedarse:"
+      ],
+      [
+       "note",
+       "¿Qué le debes a Odila?\n¿A quién conoces en Vadogrís?\n¿Qué viste una vez en el Cenagal que no has contado a nadie?\n¿Por qué te da miedo la oscuridad, o por qué finges que no?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "camino",
+   "title": "Parte 1: El camino del vado",
+   "map": "camino",
+   "scenes": [
+    {
+     "title": "Un carro de aceite",
+     "page": 0,
+     "body": [
+      [
+       "read",
+       "Lleváis todo el día detrás de dos mulas viejas y doce barriles de aceite. El camino baja entre alisos hacia el pantano, y la niebla sube a vuestro encuentro. Huele a barro y a hojas mojadas. Delante, muy lejos, debería verse la luz de una torre. No se ve."
+      ],
+      [
+       "p",
+       "Deja que hablen un poco y se presenten. Las mulas se llaman Prisa y Calma, y ninguna hace honor a su nombre."
+      ],
+      [
+       "p",
+       "Quien supere una prueba de Sabiduría (Percepción) con CD 12 nota que han dejado de cantar las ranas. El grupo no podrá ser sorprendido en la escena siguiente."
+      ],
+      [
+       "p",
+       "Quien sepa algo de la zona, o supere una prueba de Inteligencia (Historia) con CD 10, recuerda la torre del Candil: los barqueros se guían por ella y dicen que no se ha apagado nunca."
+      ]
+     ]
+    },
+    {
+     "title": "Flechas en la niebla",
+     "page": 0,
+     "body": [
+      [
+       "read",
+       "Un aliso caído corta el camino. Las mulas se paran solas. De la niebla sale una voz chillona: «¡El aceite! ¡Dejad el aceite y marchaos! ¡Nadie se hace pupa!»"
+      ],
+      [
+       "p",
+       "Hay tres goblins: dos con arco detrás de los matorrales y uno, Pulga, de pie sobre el tronco. Están más asustados que el grupo. Miran todo el rato hacia el pantano."
+      ],
+      [
+       "h",
+       "Si hablan"
+      ],
+      [
+       "p",
+       "Pulga acepta un barril a cambio de dejarlos pasar. Una prueba de Carisma (Persuasión o Intimidación) con CD 12 basta para que lo cuente todo: necesitan luz porque «los mojados» salen del agua por las noches, y viven en el molino hundido."
+      ],
+      [
+       "h",
+       "Si pelean"
+      ],
+      [
+       "p",
+       "Los goblins huyen en cuanto cae uno de ellos. Si sois tres jugadores o menos, quita un goblin. El tronco da cobertura media, y los charcos de los lados son terreno difícil."
+      ],
+      [
+       "p",
+       "Llevan encima 14 pp y un candil de barro vacío, muy gastado, con la forma de una torre grabada."
+      ]
+     ]
+    },
+    {
+     "title": "Huellas en el barro",
+     "page": 0,
+     "body": [
+      [
+       "p",
+       "Apartar el aliso cuesta una prueba de Fuerza (Atletismo) con CD 13, o diez minutos si lo hacen entre todos."
+      ],
+      [
+       "p",
+       "Junto al agua hay otras huellas. Quien supere una prueba de Sabiduría (Supervivencia) con CD 13 ve que son pies descalzos y muy hinchados. Salen del pantano, se acercan al camino y siguen hacia el pueblo."
+      ],
+      [
+       "read",
+       "El sol se esconde detrás de los alisos. Al fondo se encienden, una a una, muchas ventanas. Demasiadas para un pueblo tan pequeño. Parece que nadie quiere estar a oscuras."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vadogris",
+   "title": "Parte 2: Vadogrís",
+   "map": "vadogris",
+   "scenes": [
+    {
+     "title": "Llegada con la última luz",
+     "page": 0,
+     "body": [
+      [
+       "read",
+       "Vadogrís son veinte casas sobre pilotes, una capilla y un embarcadero. Hay velas en todas las ventanas. Una mujer grande os hace señas con un farol desde la puerta de la posada: «¡El carro! ¡Ha llegado el aceite! ¡Entrad, entrad antes de que oscurezca del todo!»"
+      ],
+      [
+       "p",
+       "Es Marga Tresremos, posadera y, a falta de otra persona, alcaldesa. Paga lo prometido, invita a la cena y les ruega que no salgan de noche."
+      ],
+      [
+       "p",
+       "Si preguntan, cuenta la verdad que conoce: el Candil se apagó hace nueve noches, la farera no baja, y dos barqueros que subieron a mirar no han vuelto. El pueblo ha reunido 60 po para quien encienda la torre."
+      ]
+     ]
+    },
+    {
+     "title": "La gente del pueblo",
+     "page": 0,
+     "body": [
+      [
+       "p",
+       "Deja que cada jugador elija a quién se acerca. Todos tienen algo que contar."
+      ],
+      [
+       "h",
+       "Marga Tresremos"
+      ],
+      [
+       "p",
+       "Práctica y de voz fuerte. Sabe que Lino, el aprendiz de la farera, bajó de la torre la primera noche y desapareció cerca del molino hundido."
+      ],
+      [
+       "h",
+       "Hermano Teobal"
+      ],
+      [
+       "p",
+       "Amable, muy cansado, con los bajos del hábito siempre mojados. Insiste en que esperen a la luna nueva, dentro de tres noches: «Entonces se arreglará solo». Una prueba de Sabiduría (Perspicacia) con CD 14 descubre que no tiene miedo, y que eso le avergüenza."
+      ],
+      [
+       "h",
+       "Vieja Jacinta"
+      ],
+      [
+       "p",
+       "La más anciana. Recuerda la canción de los fareros: «Aceite no quiere, viento no teme; con un recuerdo la llama se enciende». Es la pista para encender el Candil al final."
+      ],
+      [
+       "h",
+       "Bruno, el del embarcadero"
+      ],
+      [
+       "p",
+       "Tiene doce años y no se le escapa nada. Ha visto a Teobal remar hacia la torre de noche. Solo se lo dirá a quien le trate como a una persona mayor."
+      ]
+     ]
+    },
+    {
+     "title": "La noche de los que vuelven",
+     "page": 0,
+     "body": [
+      [
+       "read",
+       "Os despiertan los perros. Luego dejan de ladrar, todos a la vez, y eso es peor. Alguien golpea la puerta de la posada. No llama: golpea, despacio, siempre igual. Por debajo entra un hilo de agua."
+      ],
+      [
+       "p",
+       "Hay dos zombis en la puerta. Son barqueros ahogados hace años, y van hacia la luz más cercana. No hablan. Si alguien apaga las velas, se paran un asalto, confusos."
+      ],
+      [
+       "p",
+       "Al segundo asalto se oye un grito en el embarcadero: Bruno está subido a una barca y otro zombi intenta alcanzarlo. Alguien tendrá que correr."
+      ],
+      [
+       "p",
+       "Si sois tres jugadores o menos, no aparece el tercero y Bruno solo pide ayuda para entrar."
+      ],
+      [
+       "note",
+       "Al terminar la noche, el grupo sube a nivel 2."
+      ]
+     ]
+    },
+    {
+     "title": "Lo que se sabe por la mañana",
+     "page": 0,
+     "body": [
+      [
+       "read",
+       "La niebla se levanta un poco. En la plaza, Marga cuenta a los suyos en voz baja y os mira. «Están todos», dice. Y después: «Esta noche vendrán más»."
+      ],
+      [
+       "p",
+       "Los ahogados que cayeron llevan flores de papel en los bolsillos, de las que se dejan en la capilla. Teobal las reconoce y se le caen las llaves de la mano. Dirá que es por el cansancio."
+      ],
+      [
+       "p",
+       "Hay dos caminos. Pueden ir primero al molino hundido a buscar a Lino, que sabe cómo entrar en la torre y qué necesita la llama. O pueden ir directos a la torre, sin saber nada de eso. Marga recomienda lo primero, y presta una barca."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "molino",
+   "title": "Parte 3: El molino hundido",
+   "map": "molino",
+   "scenes": [
+    {
+     "title": "1. La orilla",
+     "page": 0,
+     "body": [
+      [
+       "read",
+       "El molino se inclina hacia el agua como un viejo que se duerme. La rueda está parada y llena de algas. Alrededor han clavado estacas, y en cada una hay un candil encendido. A plena luz del día."
+      ],
+      [
+       "p",
+       "Dos goblins y un lobo flaco vigilan desde la pasarela. Si Pulga salió bien parado en el camino, está aquí y saluda. Entonces no hace falta pelear: los llevará arriba."
+      ],
+      [
+       "p",
+       "Acercarse sin ser vistos por el agua pide una prueba de Destreza (Sigilo) con CD 12. El fondo es de barro y es terreno difícil."
+      ]
+     ]
+    },
+    {
+     "title": "2. La sala de la rueda",
+     "page": 0,
+     "body": [
+      [
+       "read",
+       "Dentro huele a harina vieja y a aceite quemado. Los engranajes, enormes, siguen en su sitio. Entre ellos cuelgan hamacas, cazuelas y calcetines a secar."
+      ],
+      [
+       "p",
+       "Los goblins han apilado aquí todo el aceite robado: nueve barriles. Fuego y aceite no se llevan bien. Si algo arde en esta sala, cada criatura que esté dentro al empezar su turno sufre 1d6 de daño de fuego."
+      ],
+      [
+       "p",
+       "Una palanca suelta la rueda. Quien la encuentre con una prueba de Inteligencia (Investigación) con CD 12 puede poner en marcha el molino: el ruido tapa cualquier otro, y las hamacas salen volando."
+      ]
+     ]
+    },
+    {
+     "title": "3. El desván de Rascacorchos",
+     "page": 0,
+     "body": [
+      [
+       "read",
+       "Arriba, sentado sobre un saco de harina como si fuera un trono, hay un osgo gordo con una corona de velas. Sin encender. A su lado, un chico del pueblo pela nabos. No está atado."
+      ],
+      [
+       "p",
+       "Rascacorchos es el jefe porque es el más grande, y lo sabe. Con él hay tres goblins. No quiere pelear: quiere que alguien arregle lo de la torre para poder volver a dormir."
+      ],
+      [
+       "p",
+       "El chico es Lino, el aprendiz de la farera. Los goblins lo sacaron del agua la primera noche. Se ha quedado por miedo y porque nadie más sabe hacer sopa."
+      ],
+      [
+       "h",
+       "El trato"
+      ],
+      [
+       "p",
+       "Rascacorchos deja marchar a Lino si le prometen luz para el molino. Una prueba de Carisma (Persuasión) con CD 13 lo convence; si el grupo ofrece aceite, no hace falta tirar. Si le insultan o sacan las armas, habrá pelea y se rendirá cuando pierda la mitad de sus puntos de golpe."
+      ],
+      [
+       "h",
+       "Lo que cuenta Lino"
+      ],
+      [
+       "p",
+       "Aquella noche subió alguien a la torre. Ansa le gritó que corriera. La puerta principal está cerrada por dentro, pero hay otra entrada por la cripta. Y el Candil no se enciende con fuego: hay que darle un recuerdo querido, y se pierde para siempre."
+      ]
+     ]
+    },
+    {
+     "title": "4. El sótano inundado",
+     "page": 0,
+     "body": [
+      [
+       "p",
+       "Se baja por una trampilla. El agua llega a la cintura. Aquí duermen dos ranas gigantes que los goblins no se atreven a echar. Atacan a quien haga ruido o lleve algo que brille."
+      ],
+      [
+       "p",
+       "En un nicho seco está la caja del último molinero: 35 po, una poción de curación y una linterna de revelación envuelta en cera. En la caja hay una nota: «Para cuando falte la otra luz»."
+      ],
+      [
+       "note",
+       "Al salir del molino, con Lino o sin él, el grupo sube a nivel 3."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "torre",
+   "title": "Parte 4: La torre del Candil",
+   "map": "torre",
+   "scenes": [
+    {
+     "title": "1. El camino de tablas",
+     "page": 0,
+     "body": [
+      [
+       "read",
+       "Un sendero de tablas podridas cruza el pantano. Al final, sobre una roca, está la torre: alta, negra, sin una sola luz. Bajo el agua, a los dos lados, se ven caras. Tienen los ojos cerrados. De momento."
+      ],
+      [
+       "p",
+       "A mitad de camino aparece una luz pequeña y cálida, a la izquierda, y se oye a alguien pedir ayuda. Es un fuego fatuo. Quiere sacarlos de las tablas."
+      ],
+      [
+       "p",
+       "Una prueba de Sabiduría (Perspicacia) con CD 13 nota que la voz repite siempre las mismas palabras. Quien la siga cae al agua y los ahogados le agarran: para soltarse hay que superar una prueba de Fuerza (Atletismo) con CD 12."
+      ],
+      [
+       "p",
+       "El fuego fatuo se marcha si alguien enciende una linterna de revelación, o cuando pierde la mitad de sus puntos de golpe."
+      ]
+     ]
+    },
+    {
+     "title": "2. La puerta",
+     "page": 0,
+     "body": [
+      [
+       "read",
+       "La puerta de la torre es de roble y está atrancada por dentro. Junto a ella hay una barca de la capilla, amarrada con un nudo muy pulcro. En el suelo, medio borrada, una flecha pintada con tiza señala hacia las rocas."
+      ],
+      [
+       "p",
+       "La flecha lleva a la entrada de la cripta, que conocen los fareros y Lino. Echar abajo la puerta pide una prueba de Fuerza con CD 18 y despierta a los cuatro esqueletos de la planta baja: antiguos fareros que todavía cumplen su turno."
+      ],
+      [
+       "p",
+       "Si alguien se presenta con respeto, o muestra el candil de barro de los goblins, los esqueletos bajan las armas y les abren paso. En vida, su trabajo era ayudar a quien venía de noche."
+      ]
+     ]
+    },
+    {
+     "title": "3. La cripta de los fareros",
+     "page": 0,
+     "body": [
+      [
+       "read",
+       "Doce nichos, doce nombres, doce candiles apagados. El último nicho está vacío y tiene el nombre recién grabado: Ansa Miravilla. Desde dentro, alguien susurra: «No hagáis ruido. Está comiendo»."
+      ],
+      [
+       "p",
+       "Ansa está viva, escondida tras una losa, con una pierna rota. Teobal la dejó aquí para que no le estorbara, y le trae pan cada noche. Fuera, entre las tumbas, hay un gul y dos zombis."
+      ],
+      [
+       "p",
+       "Ansa puede contar quién apagó la llama y por qué. Pide que no lo maten: «Yo también habría escuchado esa voz»."
+      ]
+     ]
+    },
+    {
+     "title": "4. La linterna",
+     "page": 0,
+     "body": [
+      [
+       "read",
+       "La sala más alta es toda de cristal. En el centro hay un cuenco de piedra, frío. El hermano Teobal está de rodillas junto a él. A su alrededor, el suelo está mojado, y en el agua hay una niña que no es del todo una niña. «Solo falta esta noche», dice sin volverse. «Por favor»."
+      ],
+      [
+       "p",
+       "La figura es un engaño del pantano. En cuanto alguien se acerca al cuenco, se deshace en dos sombras. Teobal tiene el perfil de un sectario fanático."
+      ],
+      [
+       "h",
+       "Hablar con Teobal"
+      ],
+      [
+       "p",
+       "Se le puede convencer con una prueba de Carisma (Persuasión) con CD 16. Baja a 12 si le hablan de Nela por su nombre, le enseñan las flores de papel o le acompaña Bruno. Si lo consiguen, Teobal se aparta y solo quedan las sombras."
+      ],
+      [
+       "h",
+       "Encender el Candil"
+      ],
+      [
+       "p",
+       "Como acción, quien toque el cuenco puede entregar un recuerdo querido. Pide al jugador que lo cuente en voz alta: su personaje lo olvida para siempre. La llama prende al momento, y las sombras y los ahogados se deshacen."
+      ],
+      [
+       "p",
+       "También puede hacerlo Teobal, si está de su lado. Entregará el último día que pasó con su hija."
+      ]
+     ]
+    },
+    {
+     "title": "Cuando vuelve la luz",
+     "page": 0,
+     "body": [
+      [
+       "read",
+       "Primero es una chispa. Luego la sala entera se llena de una luz dorada, la misma que hace doscientos años. Abajo, en el pantano, las caras se dan la vuelta, como quien se acomoda en la cama, y se hunden despacio. A lo lejos, en Vadogrís, alguien empieza a tocar una campana."
+      ],
+      [
+       "p",
+       "El pueblo entrega las 60 po y una fiesta que dura dos días. Marga regala a cada personaje un candil de barro con su nombre. Si cumplieron el trato con Rascacorchos, los goblins aparecen en la fiesta con sopa de nabo."
+      ],
+      [
+       "p",
+       "Decidid entre todos qué pasa con Teobal. Ansa propone que sea el próximo farero: nadie vigilará mejor esa llama."
+      ],
+      [
+       "h",
+       "Para seguir jugando"
+      ],
+      [
+       "p",
+       "La voz del agua no era de Nela, ni era la primera vez que hablaba. En la cripta hay doce nichos, y Ansa jura que los fareros han sido once. ¿Quién ocupa el que sobra?"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

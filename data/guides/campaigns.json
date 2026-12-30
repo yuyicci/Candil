@@ -1,0 +1,18 @@
+{
+ "regions": [],
+ "route": [],
+ "paper": [],
+ "campaigns": [
+  {
+   "id": "vadogris",
+   "title": "El candil de Vadogrís",
+   "from": 1,
+   "to": 3,
+   "region": "",
+   "art": "adventure/portada",
+   "tone": "Misterio y pantanos",
+   "length": "Entre 3 y 5 tardes",
+   "summary": "Una torre que llevaba doscientos años encendida se apaga, y los ahogados del pantano despiertan. Aventura corta para aprender a jugar."
+  }
+ ]
+}

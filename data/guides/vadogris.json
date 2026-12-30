@@ -1,0 +1,180 @@
+{
+ "scenes": {
+  "antes/La historia": {
+   "tip": "Con leer esta página y la Parte 1 ya puedes jugar hoy. Lo demás se lee escena a escena."
+  },
+  "antes/Por qué": {
+   "tip": "No busques respuestas perfectas. Apunta una frase de cada jugador y úsala más tarde: es lo que más se recuerda."
+  },
+  "camino/Un carro": {
+   "tip": "Cinco minutos bastan. Que digan cómo es su personaje y qué lleva en las manos."
+  },
+  "camino/Flechas": {
+   "tip": "Que el primer goblin dé más risa que miedo. Si al grupo se le ocurre negociar, deja que funcione.",
+   "foes": [
+    [
+     "Goblin",
+     3
+    ]
+   ],
+   "stuck": "Pulga grita qué quiere: aceite. Solo aceite.",
+   "quest": "Llevar el carro de aceite a Vadogrís"
+  },
+  "camino/Huellas": {
+   "tip": "Describe las huellas despacio y no digas la palabra «zombi»."
+  },
+  "vadogris/Llegada": {
+   "tip": "Marga habla deprisa y sirve comida mientras tanto. Así das información sin que parezca una lección.",
+   "quest": "Encender la torre del Candil (60 po)",
+   "picture": "farol"
+  },
+  "vadogris/La gente": {
+   "tip": "No hace falta que hablen con todos. Asegúrate de que al menos una persona mencione a Lino o el molino.",
+   "stuck": "Bruno se acerca y pregunta si las espadas son de verdad."
+  },
+  "vadogris/La noche": {
+   "tip": "Empieza con el silencio de los perros y espera tres segundos antes de seguir. Los zombis son lentos: deja que el grupo se organice.",
+   "foes": [
+    [
+     "Zombi",
+     3
+    ]
+   ],
+   "picture": "niebla"
+  },
+  "vadogris/Lo que se sabe": {
+   "tip": "Aquí suben a nivel 2. Buen momento para hacer una pausa o terminar la sesión.",
+   "quest": "Encontrar a Lino, el aprendiz de la farera"
+  },
+  "molino/1": {
+   "tip": "Los candiles encendidos de día dicen que los goblins tienen miedo. Si alguien lo comenta, dale la razón.",
+   "foes": [
+    [
+     "Goblin",
+     2
+    ],
+    [
+     "Lobo",
+     1
+    ]
+   ]
+  },
+  "molino/2": {
+   "tip": "Una sala llena de cosas que usar: hamacas, engranajes, aceite. Pregunta qué toca cada personaje."
+  },
+  "molino/3": {
+   "tip": "Rascacorchos es el momento cómico de la aventura. Ponle voz grave y mucha dignidad.",
+   "foes": [
+    [
+     "Osgo",
+     1
+    ],
+    [
+     "Goblin",
+     3
+    ]
+   ],
+   "stuck": "Lino se cansa de pelar nabos y propone el trato él mismo.",
+   "picture": "goblins"
+  },
+  "molino/4": {
+   "tip": "Esta sala se puede saltar. Es para grupos curiosos.",
+   "foes": [
+    [
+     "Rana gigante",
+     2
+    ]
+   ]
+  },
+  "torre/1": {
+   "tip": "La luz falsa es una trampa para personajes buenos. Si alguien cae, que se arrepienta, no que muera.",
+   "foes": [
+    [
+     "Fuego fatuo",
+     1
+    ]
+   ],
+   "picture": "pantano"
+  },
+  "torre/2": {
+   "tip": "Los esqueletos no son malos. Si el grupo se fija en sus uniformes, dale una pista.",
+   "foes": [
+    [
+     "Esqueleto",
+     4
+    ]
+   ],
+   "stuck": "Lino recuerda que los fareros pintaban flechas de tiza para las visitas."
+  },
+  "torre/3": {
+   "tip": "Susurra cuando hables como Ansa. Los jugadores bajarán la voz solos.",
+   "foes": [
+    [
+     "Gul",
+     1
+    ],
+    [
+     "Zombi",
+     2
+    ]
+   ],
+   "quest": "Averiguar quién apagó el Candil"
+  },
+  "torre/4": {
+   "tip": "Es el final: no tengas prisa. El recuerdo que se entrega debe contarlo el jugador, no tú.",
+   "foes": [
+    [
+     "Sectario fanático",
+     1
+    ],
+    [
+     "Sombra",
+     2
+    ]
+   ],
+   "stuck": "Recuérdales la canción de Jacinta: «con un recuerdo la llama se enciende».",
+   "picture": "noche"
+  },
+  "torre/Cuando": {
+   "tip": "Pregunta a cada jugador qué hace su personaje en la fiesta. Es el mejor final que hay."
+  }
+ },
+ "people": [
+  [
+   "Marga Tresremos",
+   "Posadera y alcaldesa de Vadogrís. Práctica, voz fuerte. Reunió las 60 po."
+  ],
+  [
+   "Hermano Teobal",
+   "Cuida la capilla. Apagó el Candil porque una voz le prometió devolverle a su hija Nela."
+  ],
+  [
+   "Ansa Miravilla",
+   "La farera. Viva, en la cripta de la torre, con una pierna rota."
+  ],
+  [
+   "Lino",
+   "Aprendiz de la farera. Está en el molino con los goblins. Sabe entrar en la torre."
+  ],
+  [
+   "Bruno",
+   "Doce años, del embarcadero. Vio a Teobal remar de noche hacia la torre."
+  ],
+  [
+   "Vieja Jacinta",
+   "La más anciana. Sabe la canción de los fareros."
+  ],
+  [
+   "Rascacorchos",
+   "Osgo, jefe de los goblins del molino. Quiere dormir tranquilo."
+  ],
+  [
+   "Pulga",
+   "Goblin del camino. Miedoso y simpático."
+  ],
+  [
+   "Odila Barranco",
+   "Comerciante de aceite. Paga el viaje del carro."
+  ]
+ ]
+}
