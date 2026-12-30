@@ -41,6 +41,11 @@ static func get_copies() -> PackedStringArray:
 	return result
 
 
+static func clear_copies() -> void:
+	for path: String in get_copies():
+		DirAccess.remove_absolute(path)
+
+
 ## Everything needed to go on with another phone: the table, the photos and who this person is.
 static func pack(table: Dictionary, token: String) -> String:
 	var photos: Dictionary = {}

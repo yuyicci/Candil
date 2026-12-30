@@ -126,6 +126,17 @@ func _undo(id: String) -> void:
 		data.history.erase(entry)
 
 
+## Forgets something that was being written down. With a character, only their changes.
+func _clear(part: String, hero_id: String) -> void:
+	match part:
+		"rolls", "journal":
+			data[part] = []
+		"history":
+			data.history = data.history.filter(func(entry: Dictionary) -> bool: return not hero_id.is_empty() and entry.hero != hero_id)
+		"progress":
+			data.merge({"scenes_done": [], "scene": "", "bookmarks": {}, "marks": {}}, true)
+
+
 func _apply(action: Dictionary) -> String:
 	match action.get("type", ""):
 		"character_create":
@@ -158,6 +169,9 @@ func _apply(action: Dictionary) -> String:
 			return HeroActions.apply(data.characters[action.id], action)
 		"undo":
 			_undo(action.entry)
+		"clear":
+			for part: String in action.parts:
+				_clear(part, action.get("hero", ""))
 		"grant_level":
 			for hero: Dictionary in data.characters.values():
 				hero.can_rise = hero.level < 20

@@ -515,3 +515,39 @@ func test_open_page_is_remembered() -> void:
 	list = PagedList.new(PagedList.cut(range(3)), row, 0, memory, "a")
 	_equal("si la lista encoge no se sale", [list._page, list.get_child_count()], [0, 1])
 	list.free()
+
+
+func test_records_can_be_erased() -> void:
+	var state: TableState = TableState.new()
+	state.keeps_history = true
+	var one: Dictionary = _hero(state)
+	var other: Dictionary = _hero(state)
+	for id: String in [one.id, other.id]:
+		state.apply({"type": "coins", "id": id, "coin": "po", "amount": 5})
+	state.apply({"type": "roll", "roll": {"total": 9, "reason": "", "detail": "", "natural": 9}})
+	state.apply({"type": "note_add", "list": "journal", "note": {"title": "Sesión 1", "text": ""}})
+	state.apply({"type": "note_add", "list": "quests", "note": {"title": "Rescate", "text": ""}})
+	state.apply({"type": "scene_open", "scene": "cueva/1"})
+	state.apply({"type": "scene_done", "scene": "cueva/1"})
+	state.apply({"type": "fog", "map": "cueva", "cells": [1, 2]})
+	var link: GDScript = load("res://src/core/link.gd")
+	_equal("un jugador no borra el historial de la mesa", link.is_allowed({"type": "clear", "parts": ["rolls"], "id": one.id}, one.get("owner", "-"), state), false)
+	state.apply({"type": "clear", "parts": ["history"], "hero": one.id})
+	_equal("solo los cambios de un personaje", state.data.history.map(func(entry: Dictionary) -> String: return entry.hero), [other.id])
+	state.apply({"type": "clear", "parts": ["rolls"]})
+	_equal("solo las tiradas", [state.data.rolls.size(), state.data.history.size(), state.data.journal.size()], [0, 1, 1])
+	var heroes: Dictionary = state.data.characters.duplicate(true)
+	state.apply({"type": "clear", "parts": ["rolls", "history", "journal", "progress"]})
+	_equal("todo el historial", [state.data.history, state.data.journal, state.data.scenes_done, state.data.scene, state.data.marks, state.data.bookmarks], [[], [], [], "", {}, {}])
+	_equal("personajes y misiones siguen", [state.data.characters == heroes, state.data.quests.size()], [true, 1])
+
+
+func test_automatic_copies_can_be_erased() -> void:
+	var file: FileAccess = FileAccess.open("user://prueba.json", FileAccess.WRITE)
+	file.store_string("{}")
+	file.close()
+	Backup.set_aside("user://prueba.json", "prueba")
+	_equal("hay copias", Backup.get_copies().is_empty(), false)
+	Backup.clear_copies()
+	_equal("ya no hay copias", Backup.get_copies().size(), 0)
+	DirAccess.remove_absolute("user://prueba.json")

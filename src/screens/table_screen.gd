@@ -13,9 +13,10 @@ func _build() -> void:
 	lines.append(Ui.button("Misiones, gente y diario", func() -> void: App.open("Notas de la campaña", NotesPage.new()), "Button", "notebook-pen"))
 	var rolls: Array = Table.state.data.rolls.slice(0, 8)
 	if not rolls.is_empty():
-		lines.append(Ui.label("Últimas tiradas", "Heading"))
+		lines.append(Ui.row([Ui.label("Últimas tiradas", "Heading"), Ui.button("Borrar", RecordsPage.ask.bind(["rolls"]), "Chip", "trash-2") if not Link.is_guest() else null], 8))
 		lines.append(Ui.column(rolls.map(create_roll_row), 4))
 	lines.append(Ui.button("Copias y versión", func() -> void: App.open("Copias y versión", CopiesPage.new()), "Row", "check-check"))
+	lines.append(Ui.button("Borrar historial", func() -> void: App.open("Historial", RecordsPage.new()), "Row", "trash-2"))
 	if not Edition.list("credits").is_empty():
 		lines.append(Ui.button("Créditos y licencias", func() -> void: App.open("Créditos y licencias", CreditsPage.new()), "Row", "scroll-text"))
 	lines.append(Ui.button("Volver a la portada", App.home_wanted.emit, "Row", "arrow-left"))

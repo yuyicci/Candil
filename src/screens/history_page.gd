@@ -24,6 +24,8 @@ func _build() -> void:
 	if entries.is_empty():
 		lines.append(Ui.label("Todavía no hay cambios.", "Small"))
 	lines.append(PagedList.new(PagedList.cut(entries), _row, 10, open_pages, str(_shows_all)))
+	if Table.state.data.history.any(func(entry: Dictionary) -> bool: return _id.is_empty() or entry.hero == _id):
+		lines.append(Ui.button("Borrar todos los cambios", RecordsPage.ask.bind(["history"], _id), "Row", "trash-2"))
 	content.add_child(Ui.margin(Ui.column(lines, 10), 16, 6))
 
 
